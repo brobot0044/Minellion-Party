@@ -1,0 +1,9636 @@
+[
+  {
+    "question": "Name something with Orange in its name",
+    "answers": [
+      {
+        "answer": "Orange Harness",
+        "points": 30
+      },
+      {
+        "answer": "Hardened Orange Stained Glass",
+        "points": 25
+      },
+      {
+        "answer": "Hardened Orange Stained Glass Pane",
+        "points": 25
+      },
+      {
+        "answer": "Orange Balloon",
+        "points": 25
+      },
+      {
+        "answer": "Orange Glow Stick",
+        "points": 25
+      },
+      {
+        "answer": "Orange Sheep",
+        "points": 25
+      },
+      {
+        "answer": "Orange Shield",
+        "points": 25
+      },
+      {
+        "answer": "Orange Shulker",
+        "points": 25
+      },
+      {
+        "answer": "Orange Sparkler",
+        "points": 25
+      },
+      {
+        "answer": "Orange Poplar Leaves",
+        "points": 18
+      },
+      {
+        "answer": "Orange Bundle",
+        "points": 17
+      },
+      {
+        "answer": "Orange Shulker Box",
+        "points": 17
+      },
+      {
+        "answer": "Orange Carpet",
+        "points": 16
+      },
+      {
+        "answer": "Orange Banner",
+        "points": 15
+      },
+      {
+        "answer": "Orange Bed",
+        "points": 15
+      },
+      {
+        "answer": "Orange Tulip",
+        "points": 15
+      },
+      {
+        "answer": "Orange Candle",
+        "points": 14
+      },
+      {
+        "answer": "Orange Concrete",
+        "points": 14
+      },
+      {
+        "answer": "Orange Concrete Slab",
+        "points": 14
+      },
+      {
+        "answer": "Orange Concrete Stairs",
+        "points": 14
+      },
+      {
+        "answer": "Orange Cushion",
+        "points": 14
+      },
+      {
+        "answer": "Orange Stained Glass",
+        "points": 14
+      },
+      {
+        "answer": "Orange Concrete Powder",
+        "points": 13
+      },
+      {
+        "answer": "Orange Dye",
+        "points": 13
+      },
+      {
+        "answer": "Orange Stained Glass Pane",
+        "points": 12
+      },
+      {
+        "answer": "Orange Wool",
+        "points": 12
+      },
+      {
+        "answer": "Orange Wool Slab",
+        "points": 11
+      },
+      {
+        "answer": "Orange Terracotta",
+        "points": 10
+      },
+      {
+        "answer": "Orange Wool Stairs",
+        "points": 10
+      },
+      {
+        "answer": "Orange Glazed Terracotta",
+        "points": 9
+      }
+    ]
+  },
+  {
+    "question": "Name an item you can only get from a mob",
+    "answers": [
+      {
+        "answer": "Music Disc: Blocks",
+        "points": 30
+      },
+      {
+        "answer": "Blue Egg",
+        "points": 22
+      },
+      {
+        "answer": "Brown Egg",
+        "points": 22
+      },
+      {
+        "answer": "Bucket of Axolotl",
+        "points": 22
+      },
+      {
+        "answer": "Bucket of Cod",
+        "points": 22
+      },
+      {
+        "answer": "Bucket of Pufferfish",
+        "points": 22
+      },
+      {
+        "answer": "Bucket of Salmon",
+        "points": 22
+      },
+      {
+        "answer": "Bucket of Sulfur Cube",
+        "points": 22
+      },
+      {
+        "answer": "Bucket of Tadpole",
+        "points": 22
+      },
+      {
+        "answer": "Bucket of Tropical Fish",
+        "points": 22
+      },
+      {
+        "answer": "Music Disc: Chirp",
+        "points": 22
+      },
+      {
+        "answer": "Music Disc: Far",
+        "points": 22
+      },
+      {
+        "answer": "Music Disc: Mall",
+        "points": 22
+      },
+      {
+        "answer": "Music Disc: Mellohi",
+        "points": 22
+      },
+      {
+        "answer": "Music Disc: Stal",
+        "points": 22
+      },
+      {
+        "answer": "Music Disc: Strad",
+        "points": 22
+      },
+      {
+        "answer": "Music Disc: Wait",
+        "points": 22
+      },
+      {
+        "answer": "Music Disc: Ward",
+        "points": 22
+      },
+      {
+        "answer": "Dragon's Breath",
+        "points": 21
+      },
+      {
+        "answer": "Milk Bucket",
+        "points": 21
+      },
+      {
+        "answer": "Music Disc: 11",
+        "points": 21
+      },
+      {
+        "answer": "Music Disc: Lava Chicken",
+        "points": 21
+      },
+      {
+        "answer": "Prismarine Shard",
+        "points": 19
+      },
+      {
+        "answer": "Glow Ink Sac",
+        "points": 18
+      },
+      {
+        "answer": "Piglin Head",
+        "points": 18
+      },
+      {
+        "answer": "Raw Rabbit",
+        "points": 18
+      },
+      {
+        "answer": "Ice Ball",
+        "points": 16
+      },
+      {
+        "answer": "Music Disc: Tears",
+        "points": 16
+      },
+      {
+        "answer": "Turtle Scute",
+        "points": 16
+      },
+      {
+        "answer": "Ochre Froglight",
+        "points": 15
+      },
+      {
+        "answer": "Pearlescent Froglight",
+        "points": 15
+      },
+      {
+        "answer": "Shulker Shell",
+        "points": 15
+      },
+      {
+        "answer": "Verdant Froglight",
+        "points": 15
+      },
+      {
+        "answer": "Armadillo Scute",
+        "points": 14
+      },
+      {
+        "answer": "Breeze Rod",
+        "points": 14
+      },
+      {
+        "answer": "Rabbit's Foot",
+        "points": 14
+      },
+      {
+        "answer": "Raw Chicken",
+        "points": 14
+      },
+      {
+        "answer": "Wither Rose",
+        "points": 14
+      },
+      {
+        "answer": "Creeper Head",
+        "points": 13
+      },
+      {
+        "answer": "Phantom Membrane",
+        "points": 13
+      },
+      {
+        "answer": "Zombie Head",
+        "points": 13
+      },
+      {
+        "answer": "Ghast Tear",
+        "points": 12
+      },
+      {
+        "answer": "Wither Skeleton Skull",
+        "points": 12
+      },
+      {
+        "answer": "Totem of Undying",
+        "points": 11
+      },
+      {
+        "answer": "Dragon Egg",
+        "points": 10
+      },
+      {
+        "answer": "Nether Star",
+        "points": 10
+      },
+      {
+        "answer": "Blaze Rod",
+        "points": 9
+      }
+    ]
+  },
+  {
+    "question": "Name a block or item that starts with I",
+    "answers": [
+      {
+        "answer": "Instant Health Arrow",
+        "points": 30
+      },
+      {
+        "answer": "Ice Bomb",
+        "points": 24
+      },
+      {
+        "answer": "Infestation Arrow",
+        "points": 24
+      },
+      {
+        "answer": "Instant Damage Arrow",
+        "points": 24
+      },
+      {
+        "answer": "Int Tag",
+        "points": 24
+      },
+      {
+        "answer": "Invisibility Arrow",
+        "points": 24
+      },
+      {
+        "answer": "Iron Sulfide",
+        "points": 24
+      },
+      {
+        "answer": "Iron Trap",
+        "points": 24
+      },
+      {
+        "answer": "Illager Banner",
+        "points": 23
+      },
+      {
+        "answer": "Infested Mossy Stone Bricks",
+        "points": 23
+      },
+      {
+        "answer": "Indium",
+        "points": 22
+      },
+      {
+        "answer": "Infested Chiseled Stone Bricks",
+        "points": 22
+      },
+      {
+        "answer": "Infested Cracked Stone Bricks",
+        "points": 22
+      },
+      {
+        "answer": "Infested Deepslate",
+        "points": 22
+      },
+      {
+        "answer": "Iridium",
+        "points": 22
+      },
+      {
+        "answer": "Iron Horse Armor",
+        "points": 22
+      },
+      {
+        "answer": "Iron Nautilus Armor",
+        "points": 22
+      },
+      {
+        "answer": "Ice Crystal",
+        "points": 21
+      },
+      {
+        "answer": "Iron Throwing Disc",
+        "points": 21
+      },
+      {
+        "answer": "Infested Cobblestone",
+        "points": 20
+      },
+      {
+        "answer": "Infested Stone Bricks",
+        "points": 20
+      },
+      {
+        "answer": "Iron Pressure Plate",
+        "points": 20
+      },
+      {
+        "answer": "Infested Stone",
+        "points": 19
+      },
+      {
+        "answer": "Iodine",
+        "points": 19
+      },
+      {
+        "answer": "Ice Ball",
+        "points": 18
+      },
+      {
+        "answer": "Iron Chain",
+        "points": 18
+      },
+      {
+        "answer": "Iron Golem Spawn Egg",
+        "points": 18
+      },
+      {
+        "answer": "Iron Spear",
+        "points": 18
+      },
+      {
+        "answer": "Iron Trapdoor",
+        "points": 18
+      },
+      {
+        "answer": "Iron Boots",
+        "points": 17
+      },
+      {
+        "answer": "Iron Door",
+        "points": 17
+      },
+      {
+        "answer": "Iron Hoe",
+        "points": 17
+      },
+      {
+        "answer": "Iron Leggings",
+        "points": 17
+      },
+      {
+        "answer": "Icicle",
+        "points": 16
+      },
+      {
+        "answer": "Iron Axe",
+        "points": 16
+      },
+      {
+        "answer": "Iron Shovel",
+        "points": 16
+      },
+      {
+        "answer": "Ink Sac",
+        "points": 15
+      },
+      {
+        "answer": "Iron Bars",
+        "points": 14
+      },
+      {
+        "answer": "Iron Nugget",
+        "points": 14
+      },
+      {
+        "answer": "Infested Potion",
+        "points": 13
+      },
+      {
+        "answer": "Iron Pickaxe",
+        "points": 13
+      },
+      {
+        "answer": "Iron Block",
+        "points": 12
+      },
+      {
+        "answer": "Iron Chestplate",
+        "points": 12
+      },
+      {
+        "answer": "Iron Helmet",
+        "points": 12
+      },
+      {
+        "answer": "Iron Ore",
+        "points": 12
+      },
+      {
+        "answer": "Iron Sword",
+        "points": 12
+      },
+      {
+        "answer": "Item Frame",
+        "points": 11
+      },
+      {
+        "answer": "Ice",
+        "points": 10
+      },
+      {
+        "answer": "Iron Ingot",
+        "points": 8
+      },
+      {
+        "answer": "No answer",
+        "points": 0
+      }
+    ]
+  },
+  {
+    "question": "Name a block or item you can't get in Survival",
+    "answers": [
+      {
+        "answer": "Hardened Red Stained Glass Pane",
+        "points": 30
+      },
+      {
+        "answer": "Actinium",
+        "points": 25
+      },
+      {
+        "answer": "Air",
+        "points": 25
+      },
+      {
+        "answer": "Aluminum",
+        "points": 25
+      },
+      {
+        "answer": "Aluminum Oxide",
+        "points": 25
+      },
+      {
+        "answer": "Americium",
+        "points": 25
+      },
+      {
+        "answer": "Ammonia",
+        "points": 25
+      },
+      {
+        "answer": "An Ant",
+        "points": 25
+      },
+      {
+        "answer": "Antidote",
+        "points": 25
+      },
+      {
+        "answer": "Antimony",
+        "points": 25
+      },
+      {
+        "answer": "Argon",
+        "points": 25
+      },
+      {
+        "answer": "Armadillo Spawn Egg",
+        "points": 25
+      },
+      {
+        "answer": "Arsenic",
+        "points": 25
+      },
+      {
+        "answer": "Astatine",
+        "points": 25
+      },
+      {
+        "answer": "Attached Melon Stem",
+        "points": 25
+      },
+      {
+        "answer": "Axolotl Spawn Egg",
+        "points": 25
+      },
+      {
+        "answer": "Bamboo Sapling",
+        "points": 25
+      },
+      {
+        "answer": "Barium",
+        "points": 25
+      },
+      {
+        "answer": "Barium Sulfate",
+        "points": 25
+      },
+      {
+        "answer": "Bat Spawn Egg",
+        "points": 25
+      },
+      {
+        "answer": "Batato Spawn Egg",
+        "points": 25
+      },
+      {
+        "answer": "Bee Spawn Egg",
+        "points": 25
+      },
+      {
+        "answer": "Benzene",
+        "points": 25
+      },
+      {
+        "answer": "Berkelium",
+        "points": 25
+      },
+      {
+        "answer": "Beryllium",
+        "points": 25
+      },
+      {
+        "answer": "Bismuth",
+        "points": 25
+      },
+      {
+        "answer": "Black Balloon",
+        "points": 25
+      },
+      {
+        "answer": "Blaze Spawn Egg",
+        "points": 25
+      },
+      {
+        "answer": "Bleach",
+        "points": 25
+      },
+      {
+        "answer": "Blue Balloon",
+        "points": 25
+      },
+      {
+        "answer": "Blue Glow Stick",
+        "points": 25
+      },
+      {
+        "answer": "Blue Sparkler",
+        "points": 25
+      },
+      {
+        "answer": "Blue Torch",
+        "points": 25
+      },
+      {
+        "answer": "Board",
+        "points": 25
+      },
+      {
+        "answer": "Bogged Spawn Egg",
+        "points": 25
+      },
+      {
+        "answer": "Bohrium",
+        "points": 25
+      },
+      {
+        "answer": "Boron",
+        "points": 25
+      },
+      {
+        "answer": "Boron Trioxide",
+        "points": 25
+      },
+      {
+        "answer": "Breeze Spawn Egg",
+        "points": 25
+      },
+      {
+        "answer": "Bromine",
+        "points": 25
+      },
+      {
+        "answer": "Brown Balloon",
+        "points": 25
+      },
+      {
+        "answer": "Brown Glow Stick",
+        "points": 25
+      },
+      {
+        "answer": "Cadmium",
+        "points": 25
+      },
+      {
+        "answer": "Calcium",
+        "points": 25
+      },
+      {
+        "answer": "Calcium Bromide",
+        "points": 25
+      },
+      {
+        "answer": "Calcium Chloride",
+        "points": 25
+      },
+      {
+        "answer": "Californium",
+        "points": 25
+      },
+      {
+        "answer": "Camel Husk Spawn Egg",
+        "points": 25
+      },
+      {
+        "answer": "Camel Spawn Egg",
+        "points": 25
+      },
+      {
+        "answer": "Camera",
+        "points": 25
+      },
+      {
+        "answer": "Candle Cake",
+        "points": 25
+      },
+      {
+        "answer": "Carbon",
+        "points": 25
+      },
+      {
+        "answer": "Cat Spawn Egg",
+        "points": 25
+      },
+      {
+        "answer": "Cave Spider Spawn Egg",
+        "points": 25
+      },
+      {
+        "answer": "Cerium",
+        "points": 25
+      },
+      {
+        "answer": "Cerium Chloride",
+        "points": 25
+      },
+      {
+        "answer": "Cesium",
+        "points": 25
+      },
+      {
+        "answer": "Chicken Spawn Egg",
+        "points": 25
+      },
+      {
+        "answer": "Chiseled Purpur",
+        "points": 25
+      },
+      {
+        "answer": "Chlorine",
+        "points": 25
+      },
+      {
+        "answer": "Chromium",
+        "points": 25
+      },
+      {
+        "answer": "Cobalt",
+        "points": 25
+      },
+      {
+        "answer": "Cod Spawn Egg",
+        "points": 25
+      },
+      {
+        "answer": "Compound Creator",
+        "points": 25
+      },
+      {
+        "answer": "Copernicium",
+        "points": 25
+      },
+      {
+        "answer": "Copper Golem Spawn Egg",
+        "points": 25
+      },
+      {
+        "answer": "Copper Horn",
+        "points": 25
+      },
+      {
+        "answer": "Cow Spawn Egg",
+        "points": 25
+      },
+      {
+        "answer": "Creaking Spawn Egg",
+        "points": 25
+      },
+      {
+        "answer": "Crude Oil",
+        "points": 25
+      },
+      {
+        "answer": "Curium",
+        "points": 25
+      },
+      {
+        "answer": "Cyan Balloon",
+        "points": 25
+      },
+      {
+        "answer": "Cyan Glow Stick",
+        "points": 25
+      },
+      {
+        "answer": "Darmstadtium",
+        "points": 25
+      },
+      {
+        "answer": "debug_fourj_item",
+        "points": 25
+      },
+      {
+        "answer": "Deprecated Anvil",
+        "points": 25
+      },
+      {
+        "answer": "Dolphin Spawn Egg",
+        "points": 25
+      },
+      {
+        "answer": "Donkey Spawn Egg",
+        "points": 25
+      },
+      {
+        "answer": "Drowned Spawn Egg",
+        "points": 25
+      },
+      {
+        "answer": "Dubnium",
+        "points": 25
+      },
+      {
+        "answer": "Dysprosium",
+        "points": 25
+      },
+      {
+        "answer": "Einsteinium",
+        "points": 25
+      },
+      {
+        "answer": "Elder Guardian Spawn Egg",
+        "points": 25
+      },
+      {
+        "answer": "Element Constructor",
+        "points": 25
+      },
+      {
+        "answer": "Elixir",
+        "points": 25
+      },
+      {
+        "answer": "Enderman Spawn Egg",
+        "points": 25
+      },
+      {
+        "answer": "Endermite Spawn Egg",
+        "points": 25
+      },
+      {
+        "answer": "Erbium",
+        "points": 25
+      },
+      {
+        "answer": "Europium",
+        "points": 25
+      },
+      {
+        "answer": "Evoker Spawn Egg",
+        "points": 25
+      },
+      {
+        "answer": "Eye Drops",
+        "points": 25
+      },
+      {
+        "answer": "Fermium",
+        "points": 25
+      },
+      {
+        "answer": "Flerovium",
+        "points": 25
+      },
+      {
+        "answer": "Fluorine",
+        "points": 25
+      },
+      {
+        "answer": "Fox Spawn Egg",
+        "points": 25
+      },
+      {
+        "answer": "Francium",
+        "points": 25
+      },
+      {
+        "answer": "Frog Spawn Egg",
+        "points": 25
+      },
+      {
+        "answer": "Frostbite Spawn Egg",
+        "points": 25
+      },
+      {
+        "answer": "Frosted Ice",
+        "points": 25
+      },
+      {
+        "answer": "Funky Portal",
+        "points": 25
+      },
+      {
+        "answer": "Gadolinium",
+        "points": 25
+      },
+      {
+        "answer": "Gallium",
+        "points": 25
+      },
+      {
+        "answer": "Garbage",
+        "points": 25
+      },
+      {
+        "answer": "Gear",
+        "points": 25
+      },
+      {
+        "answer": "Germanium",
+        "points": 25
+      },
+      {
+        "answer": "Ghast Spawn Egg",
+        "points": 25
+      },
+      {
+        "answer": "Glow Squid Spawn Egg",
+        "points": 25
+      },
+      {
+        "answer": "Glowing Obsidian",
+        "points": 25
+      },
+      {
+        "answer": "Glue",
+        "points": 25
+      },
+      {
+        "answer": "Goat Spawn Egg",
+        "points": 25
+      },
+      {
+        "answer": "grass_carried",
+        "points": 25
+      },
+      {
+        "answer": "Gray Balloon",
+        "points": 25
+      },
+      {
+        "answer": "Gray Glow Stick",
+        "points": 25
+      },
+      {
+        "answer": "Green Balloon",
+        "points": 25
+      },
+      {
+        "answer": "Green Glow Stick",
+        "points": 25
+      },
+      {
+        "answer": "Green Shrub",
+        "points": 25
+      },
+      {
+        "answer": "Green Sparkler",
+        "points": 25
+      },
+      {
+        "answer": "Green Torch",
+        "points": 25
+      },
+      {
+        "answer": "Guardian Spawn Egg",
+        "points": 25
+      },
+      {
+        "answer": "Hafnium",
+        "points": 25
+      },
+      {
+        "answer": "Happy Ghast Spawn Egg",
+        "points": 25
+      },
+      {
+        "answer": "Hardened Black Stained Glass",
+        "points": 25
+      },
+      {
+        "answer": "Hardened Black Stained Glass Pane",
+        "points": 25
+      },
+      {
+        "answer": "Hardened Blue Stained Glass",
+        "points": 25
+      },
+      {
+        "answer": "Hardened Blue Stained Glass Pane",
+        "points": 25
+      },
+      {
+        "answer": "Hardened Brown Stained Glass",
+        "points": 25
+      },
+      {
+        "answer": "Hardened Brown Stained Glass Pane",
+        "points": 25
+      },
+      {
+        "answer": "Hardened Cyan Stained Glass",
+        "points": 25
+      },
+      {
+        "answer": "Hardened Cyan Stained Glass Pane",
+        "points": 25
+      },
+      {
+        "answer": "Hardened Glass",
+        "points": 25
+      },
+      {
+        "answer": "Hardened Glass Pane",
+        "points": 25
+      },
+      {
+        "answer": "Hardened Gray Stained Glass",
+        "points": 25
+      },
+      {
+        "answer": "Hardened Gray Stained Glass Pane",
+        "points": 25
+      },
+      {
+        "answer": "Hardened Green Stained Glass",
+        "points": 25
+      },
+      {
+        "answer": "Hardened Green Stained Glass Pane",
+        "points": 25
+      },
+      {
+        "answer": "Hardened Light Blue Stained Glass",
+        "points": 25
+      },
+      {
+        "answer": "Hardened Light Blue Stained Glass Pane",
+        "points": 25
+      },
+      {
+        "answer": "Hardened Light Gray Stained Glass",
+        "points": 25
+      },
+      {
+        "answer": "Hardened Light Gray Stained Glass Pane",
+        "points": 25
+      },
+      {
+        "answer": "Hardened Lime Stained Glass",
+        "points": 25
+      },
+      {
+        "answer": "Hardened Lime Stained Glass Pane",
+        "points": 25
+      },
+      {
+        "answer": "Hardened Magenta Stained Glass",
+        "points": 25
+      },
+      {
+        "answer": "Hardened Magenta Stained Glass Pane",
+        "points": 25
+      },
+      {
+        "answer": "Hardened Orange Stained Glass",
+        "points": 25
+      },
+      {
+        "answer": "Hardened Orange Stained Glass Pane",
+        "points": 25
+      },
+      {
+        "answer": "Hardened Pink Stained Glass",
+        "points": 25
+      },
+      {
+        "answer": "Hardened Pink Stained Glass Pane",
+        "points": 25
+      },
+      {
+        "answer": "Hardened Purple Stained Glass",
+        "points": 25
+      },
+      {
+        "answer": "Hardened Purple Stained Glass Pane",
+        "points": 25
+      },
+      {
+        "answer": "Hardened Red Stained Glass",
+        "points": 25
+      },
+      {
+        "answer": "Command Block",
+        "points": 8
+      }
+    ]
+  },
+  {
+    "question": "Name a mob that has no legs",
+    "answers": [
+      {
+        "answer": "Zombie Nautilus",
+        "points": 30
+      },
+      {
+        "answer": "Sulfur Cube",
+        "points": 18
+      },
+      {
+        "answer": "Tadpole",
+        "points": 16
+      },
+      {
+        "answer": "Nautilus",
+        "points": 16
+      },
+      {
+        "answer": "Breeze",
+        "points": 15
+      },
+      {
+        "answer": "Elder Guardian",
+        "points": 15
+      },
+      {
+        "answer": "Happy Ghast",
+        "points": 15
+      },
+      {
+        "answer": "Glow Squid",
+        "points": 14
+      },
+      {
+        "answer": "Magma Cube",
+        "points": 14
+      },
+      {
+        "answer": "Pufferfish",
+        "points": 14
+      },
+      {
+        "answer": "Shulker",
+        "points": 14
+      },
+      {
+        "answer": "Snow Golem",
+        "points": 14
+      },
+      {
+        "answer": "Allay",
+        "points": 13
+      },
+      {
+        "answer": "Dolphin",
+        "points": 13
+      },
+      {
+        "answer": "Guardian",
+        "points": 13
+      },
+      {
+        "answer": "Silverfish",
+        "points": 13
+      },
+      {
+        "answer": "Vex",
+        "points": 13
+      },
+      {
+        "answer": "Wither",
+        "points": 13
+      },
+      {
+        "answer": "Blaze",
+        "points": 12
+      },
+      {
+        "answer": "Cod",
+        "points": 12
+      },
+      {
+        "answer": "Endermite",
+        "points": 12
+      },
+      {
+        "answer": "Phantom",
+        "points": 12
+      },
+      {
+        "answer": "Salmon",
+        "points": 12
+      },
+      {
+        "answer": "Slime",
+        "points": 12
+      },
+      {
+        "answer": "Tropical Fish",
+        "points": 12
+      },
+      {
+        "answer": "Ghast",
+        "points": 11
+      },
+      {
+        "answer": "Squid",
+        "points": 11
+      }
+    ]
+  },
+  {
+    "question": "Name something you can make dye from",
+    "answers": [
+      {
+        "answer": "Closed Eyeblossom",
+        "points": 30
+      },
+      {
+        "answer": "Golden Dandelion",
+        "points": 22
+      },
+      {
+        "answer": "Pink Petals",
+        "points": 22
+      },
+      {
+        "answer": "Pitcher Plant",
+        "points": 22
+      },
+      {
+        "answer": "Wildflowers",
+        "points": 22
+      },
+      {
+        "answer": "Open Eyeblossom",
+        "points": 21
+      },
+      {
+        "answer": "Torchflower",
+        "points": 19
+      },
+      {
+        "answer": "Cactus Flower",
+        "points": 18
+      },
+      {
+        "answer": "Azure Bluet",
+        "points": 16
+      },
+      {
+        "answer": "Dye",
+        "points": 16
+      },
+      {
+        "answer": "Pink Tulip",
+        "points": 16
+      },
+      {
+        "answer": "Red Tulip",
+        "points": 16
+      },
+      {
+        "answer": "White Tulip",
+        "points": 16
+      },
+      {
+        "answer": "Allium",
+        "points": 15
+      },
+      {
+        "answer": "Beetroot",
+        "points": 15
+      },
+      {
+        "answer": "Blue Orchid",
+        "points": 15
+      },
+      {
+        "answer": "Oxeye Daisy",
+        "points": 15
+      },
+      {
+        "answer": "Peony",
+        "points": 15
+      },
+      {
+        "answer": "Sea Pickle",
+        "points": 15
+      },
+      {
+        "answer": "Wither Rose",
+        "points": 15
+      },
+      {
+        "answer": "Cornflower",
+        "points": 14
+      },
+      {
+        "answer": "Lilac",
+        "points": 14
+      },
+      {
+        "answer": "Lily of the Valley",
+        "points": 14
+      },
+      {
+        "answer": "Orange Tulip",
+        "points": 14
+      },
+      {
+        "answer": "Rose Bush",
+        "points": 14
+      },
+      {
+        "answer": "Sunflower",
+        "points": 14
+      },
+      {
+        "answer": "Cocoa Beans",
+        "points": 12
+      },
+      {
+        "answer": "Dandelion",
+        "points": 12
+      },
+      {
+        "answer": "Ink Sac",
+        "points": 12
+      },
+      {
+        "answer": "Bone Meal",
+        "points": 11
+      },
+      {
+        "answer": "Lapis Lazuli",
+        "points": 11
+      },
+      {
+        "answer": "Cactus",
+        "points": 10
+      },
+      {
+        "answer": "Poppy",
+        "points": 9
+      }
+    ]
+  },
+  {
+    "question": "Name a Pokemon you can find in Cobblemon",
+    "answers": [
+      {
+        "answer": "Corsola",
+        "points": 30
+      },
+      {
+        "answer": "Abomasnow",
+        "points": 25
+      },
+      {
+        "answer": "Absol",
+        "points": 25
+      },
+      {
+        "answer": "Accelgor",
+        "points": 25
+      },
+      {
+        "answer": "Aegislash",
+        "points": 25
+      },
+      {
+        "answer": "Aerodactyl",
+        "points": 25
+      },
+      {
+        "answer": "Aggron",
+        "points": 25
+      },
+      {
+        "answer": "Aipom",
+        "points": 25
+      },
+      {
+        "answer": "Alcremie",
+        "points": 25
+      },
+      {
+        "answer": "Alomomola",
+        "points": 25
+      },
+      {
+        "answer": "Altaria",
+        "points": 25
+      },
+      {
+        "answer": "Amaura",
+        "points": 25
+      },
+      {
+        "answer": "Ambipom",
+        "points": 25
+      },
+      {
+        "answer": "Amoonguss",
+        "points": 25
+      },
+      {
+        "answer": "Ampharos",
+        "points": 25
+      },
+      {
+        "answer": "Annihilape",
+        "points": 25
+      },
+      {
+        "answer": "Anorith",
+        "points": 25
+      },
+      {
+        "answer": "Appletun",
+        "points": 25
+      },
+      {
+        "answer": "Applin",
+        "points": 25
+      },
+      {
+        "answer": "Araquanid",
+        "points": 25
+      },
+      {
+        "answer": "Arbok",
+        "points": 25
+      },
+      {
+        "answer": "Arcanine",
+        "points": 25
+      },
+      {
+        "answer": "Archaludon",
+        "points": 25
+      },
+      {
+        "answer": "Archen",
+        "points": 25
+      },
+      {
+        "answer": "Archeops",
+        "points": 25
+      },
+      {
+        "answer": "Arctovish",
+        "points": 25
+      },
+      {
+        "answer": "Arctozolt",
+        "points": 25
+      },
+      {
+        "answer": "Ariados",
+        "points": 25
+      },
+      {
+        "answer": "Armaldo",
+        "points": 25
+      },
+      {
+        "answer": "Armarouge",
+        "points": 25
+      },
+      {
+        "answer": "Aromatisse",
+        "points": 25
+      },
+      {
+        "answer": "Aron",
+        "points": 25
+      },
+      {
+        "answer": "Arrokuda",
+        "points": 25
+      },
+      {
+        "answer": "Audino",
+        "points": 25
+      },
+      {
+        "answer": "Aurorus",
+        "points": 25
+      },
+      {
+        "answer": "Avalugg",
+        "points": 25
+      },
+      {
+        "answer": "Axew",
+        "points": 25
+      },
+      {
+        "answer": "Azumarill",
+        "points": 25
+      },
+      {
+        "answer": "Azurill",
+        "points": 25
+      },
+      {
+        "answer": "Bagon",
+        "points": 25
+      },
+      {
+        "answer": "Baltoy",
+        "points": 25
+      },
+      {
+        "answer": "Banette",
+        "points": 25
+      },
+      {
+        "answer": "Barbaracle",
+        "points": 25
+      },
+      {
+        "answer": "Barboach",
+        "points": 25
+      },
+      {
+        "answer": "Barraskewda",
+        "points": 25
+      },
+      {
+        "answer": "Basculegion",
+        "points": 25
+      },
+      {
+        "answer": "Basculin",
+        "points": 25
+      },
+      {
+        "answer": "Bastiodon",
+        "points": 25
+      },
+      {
+        "answer": "Bayleef",
+        "points": 25
+      },
+      {
+        "answer": "Beartic",
+        "points": 25
+      },
+      {
+        "answer": "Beautifly",
+        "points": 25
+      },
+      {
+        "answer": "Beedrill",
+        "points": 25
+      },
+      {
+        "answer": "Beldum",
+        "points": 25
+      },
+      {
+        "answer": "Bellibolt",
+        "points": 25
+      },
+      {
+        "answer": "Bellossom",
+        "points": 25
+      },
+      {
+        "answer": "Bellsprout",
+        "points": 25
+      },
+      {
+        "answer": "Bergmite",
+        "points": 25
+      },
+      {
+        "answer": "Bewear",
+        "points": 25
+      },
+      {
+        "answer": "Bibarel",
+        "points": 25
+      },
+      {
+        "answer": "Bidoof",
+        "points": 25
+      },
+      {
+        "answer": "Binacle",
+        "points": 25
+      },
+      {
+        "answer": "Bisharp",
+        "points": 25
+      },
+      {
+        "answer": "Blaziken",
+        "points": 25
+      },
+      {
+        "answer": "Blissey",
+        "points": 25
+      },
+      {
+        "answer": "Blitzle",
+        "points": 25
+      },
+      {
+        "answer": "Boldore",
+        "points": 25
+      },
+      {
+        "answer": "Boltund",
+        "points": 25
+      },
+      {
+        "answer": "Bonsly",
+        "points": 25
+      },
+      {
+        "answer": "Bouffalant",
+        "points": 25
+      },
+      {
+        "answer": "Bounsweet",
+        "points": 25
+      },
+      {
+        "answer": "Braixen",
+        "points": 25
+      },
+      {
+        "answer": "Brambleghast",
+        "points": 25
+      },
+      {
+        "answer": "Bramblin",
+        "points": 25
+      },
+      {
+        "answer": "Braviary",
+        "points": 25
+      },
+      {
+        "answer": "Breloom",
+        "points": 25
+      },
+      {
+        "answer": "Brionne",
+        "points": 25
+      },
+      {
+        "answer": "Bronzong",
+        "points": 25
+      },
+      {
+        "answer": "Bronzor",
+        "points": 25
+      },
+      {
+        "answer": "Bruxish",
+        "points": 25
+      },
+      {
+        "answer": "Budew",
+        "points": 25
+      },
+      {
+        "answer": "Buizel",
+        "points": 25
+      },
+      {
+        "answer": "Buneary",
+        "points": 25
+      },
+      {
+        "answer": "Bunnelby",
+        "points": 25
+      },
+      {
+        "answer": "Burmy",
+        "points": 25
+      },
+      {
+        "answer": "Butterfree",
+        "points": 25
+      },
+      {
+        "answer": "Cacnea",
+        "points": 25
+      },
+      {
+        "answer": "Cacturne",
+        "points": 25
+      },
+      {
+        "answer": "Camerupt",
+        "points": 25
+      },
+      {
+        "answer": "Capsakid",
+        "points": 25
+      },
+      {
+        "answer": "Carbink",
+        "points": 25
+      },
+      {
+        "answer": "Carkol",
+        "points": 25
+      },
+      {
+        "answer": "Carnivine",
+        "points": 25
+      },
+      {
+        "answer": "Carracosta",
+        "points": 25
+      },
+      {
+        "answer": "Carvanha",
+        "points": 25
+      },
+      {
+        "answer": "Cascoon",
+        "points": 25
+      },
+      {
+        "answer": "Caterpie",
+        "points": 25
+      },
+      {
+        "answer": "Centiskorch",
+        "points": 25
+      },
+      {
+        "answer": "Ceruledge",
+        "points": 25
+      },
+      {
+        "answer": "Cetitan",
+        "points": 25
+      },
+      {
+        "answer": "Cetoddle",
+        "points": 25
+      },
+      {
+        "answer": "Chandelure",
+        "points": 25
+      },
+      {
+        "answer": "Chansey",
+        "points": 25
+      },
+      {
+        "answer": "Charcadet",
+        "points": 25
+      },
+      {
+        "answer": "Charjabug",
+        "points": 25
+      },
+      {
+        "answer": "Chatot",
+        "points": 25
+      },
+      {
+        "answer": "Cherrim",
+        "points": 25
+      },
+      {
+        "answer": "Cherubi",
+        "points": 25
+      },
+      {
+        "answer": "Chesnaught",
+        "points": 25
+      },
+      {
+        "answer": "Chespin",
+        "points": 25
+      },
+      {
+        "answer": "Chewtle",
+        "points": 25
+      },
+      {
+        "answer": "Chikorita",
+        "points": 25
+      },
+      {
+        "answer": "Chimchar",
+        "points": 25
+      },
+      {
+        "answer": "Chimecho",
+        "points": 25
+      },
+      {
+        "answer": "Chinchou",
+        "points": 25
+      },
+      {
+        "answer": "Chingling",
+        "points": 25
+      },
+      {
+        "answer": "Cinccino",
+        "points": 25
+      },
+      {
+        "answer": "Cinderace",
+        "points": 25
+      },
+      {
+        "answer": "Clamperl",
+        "points": 25
+      },
+      {
+        "answer": "Clauncher",
+        "points": 25
+      },
+      {
+        "answer": "Clawitzer",
+        "points": 25
+      },
+      {
+        "answer": "Claydol",
+        "points": 25
+      },
+      {
+        "answer": "Clefable",
+        "points": 25
+      },
+      {
+        "answer": "Clefairy",
+        "points": 25
+      },
+      {
+        "answer": "Cleffa",
+        "points": 25
+      },
+      {
+        "answer": "Clobbopus",
+        "points": 25
+      },
+      {
+        "answer": "Clodsire",
+        "points": 25
+      },
+      {
+        "answer": "Cloyster",
+        "points": 25
+      },
+      {
+        "answer": "Coalossal",
+        "points": 25
+      },
+      {
+        "answer": "Cofagrigus",
+        "points": 25
+      },
+      {
+        "answer": "Combee",
+        "points": 25
+      },
+      {
+        "answer": "Combusken",
+        "points": 25
+      },
+      {
+        "answer": "Comfey",
+        "points": 25
+      },
+      {
+        "answer": "Conkeldurr",
+        "points": 25
+      },
+      {
+        "answer": "Copperajah",
+        "points": 25
+      },
+      {
+        "answer": "Corphish",
+        "points": 25
+      },
+      {
+        "answer": "Corviknight",
+        "points": 25
+      },
+      {
+        "answer": "Corvisquire",
+        "points": 25
+      },
+      {
+        "answer": "Cottonee",
+        "points": 25
+      },
+      {
+        "answer": "Crabominable",
+        "points": 25
+      },
+      {
+        "answer": "Crabrawler",
+        "points": 25
+      },
+      {
+        "answer": "Cradily",
+        "points": 25
+      },
+      {
+        "answer": "Cramorant",
+        "points": 25
+      },
+      {
+        "answer": "Cranidos",
+        "points": 25
+      },
+      {
+        "answer": "Crawdaunt",
+        "points": 25
+      },
+      {
+        "answer": "Croagunk",
+        "points": 25
+      },
+      {
+        "answer": "Crobat",
+        "points": 25
+      },
+      {
+        "answer": "Crocalor",
+        "points": 25
+      },
+      {
+        "answer": "Croconaw",
+        "points": 25
+      },
+      {
+        "answer": "Crustle",
+        "points": 25
+      },
+      {
+        "answer": "Cryogonal",
+        "points": 25
+      },
+      {
+        "answer": "Pikachu",
+        "points": 8
+      }
+    ]
+  },
+  {
+    "question": "Name a mob that doesn't exist in real life",
+    "answers": [
+      {
+        "answer": "Bogged",
+        "points": 19
+      }
+    ]
+  },
+  {
+    "question": "Name a block that gives off a redstone signal when something steps on it or touches it",
+    "answers": [
+      {
+        "answer": "String",
+        "points": 13
+      }
+    ]
+  },
+  {
+    "question": "Name something you can hear in a cave",
+    "answers": [
+      {
+        "answer": "Water",
+        "points": 11
+      }
+    ]
+  },
+  {
+    "question": "Name a PvP kit, tier or game mode",
+    "answers": [
+      {
+        "answer": "Diamond Vanilla",
+        "points": 30
+      },
+      {
+        "answer": "1.8 PvP",
+        "points": 25
+      },
+      {
+        "answer": "Anchor PvP",
+        "points": 25
+      },
+      {
+        "answer": "Battle Box",
+        "points": 25
+      },
+      {
+        "answer": "Build UHC",
+        "points": 25
+      },
+      {
+        "answer": "Combat Ace",
+        "points": 25
+      },
+      {
+        "answer": "Combat Cadet",
+        "points": 25
+      },
+      {
+        "answer": "Combat Grandmaster",
+        "points": 25
+      },
+      {
+        "answer": "Combat Master",
+        "points": 25
+      },
+      {
+        "answer": "Combat Novice",
+        "points": 25
+      },
+      {
+        "answer": "Combat Specialist",
+        "points": 25
+      },
+      {
+        "answer": "Fireball Fight",
+        "points": 25
+      },
+      {
+        "answer": "Fist",
+        "points": 25
+      },
+      {
+        "answer": "Friendly PvP",
+        "points": 25
+      },
+      {
+        "answer": "Hardcore",
+        "points": 25
+      },
+      {
+        "answer": "HCF",
+        "points": 25
+      },
+      {
+        "answer": "Lifesteal",
+        "points": 25
+      },
+      {
+        "answer": "MLG Rush",
+        "points": 25
+      },
+      {
+        "answer": "NoEnchant",
+        "points": 25
+      },
+      {
+        "answer": "OG Vanilla",
+        "points": 25
+      },
+      {
+        "answer": "OITC",
+        "points": 25
+      },
+      {
+        "answer": "Organized PvP",
+        "points": 25
+      },
+      {
+        "answer": "Pearl Fight",
+        "points": 25
+      },
+      {
+        "answer": "Retired Tier 1",
+        "points": 25
+      },
+      {
+        "answer": "Shield PvP",
+        "points": 25
+      },
+      {
+        "answer": "SkyBattle",
+        "points": 25
+      },
+      {
+        "answer": "Skyblock",
+        "points": 25
+      },
+      {
+        "answer": "Stick Fight",
+        "points": 25
+      },
+      {
+        "answer": "Bow Spleef",
+        "points": 24
+      },
+      {
+        "answer": "Gapple",
+        "points": 24
+      },
+      {
+        "answer": "Blitz",
+        "points": 22
+      },
+      {
+        "answer": "HT4",
+        "points": 22
+      },
+      {
+        "answer": "HT5",
+        "points": 22
+      },
+      {
+        "answer": "LT2",
+        "points": 22
+      },
+      {
+        "answer": "LT4",
+        "points": 22
+      },
+      {
+        "answer": "Bridge",
+        "points": 21
+      },
+      {
+        "answer": "Capture the Flag",
+        "points": 21
+      },
+      {
+        "answer": "Classic",
+        "points": 21
+      },
+      {
+        "answer": "DiaPot",
+        "points": 21
+      },
+      {
+        "answer": "Duels",
+        "points": 21
+      },
+      {
+        "answer": "Kit PvP",
+        "points": 21
+      },
+      {
+        "answer": "LT3",
+        "points": 21
+      },
+      {
+        "answer": "LT5",
+        "points": 21
+      },
+      {
+        "answer": "Soup",
+        "points": 21
+      },
+      {
+        "answer": "Speed",
+        "points": 21
+      },
+      {
+        "answer": "Bed",
+        "points": 20
+      },
+      {
+        "answer": "Boxing",
+        "points": 20
+      },
+      {
+        "answer": "Combo",
+        "points": 20
+      },
+      {
+        "answer": "HT3",
+        "points": 20
+      },
+      {
+        "answer": "Debuff",
+        "points": 19
+      },
+      {
+        "answer": "Manhunt",
+        "points": 19
+      },
+      {
+        "answer": "Netherite SMP",
+        "points": 18
+      },
+      {
+        "answer": "Spleef",
+        "points": 18
+      },
+      {
+        "answer": "Trident",
+        "points": 18
+      },
+      {
+        "answer": "HT2",
+        "points": 17
+      },
+      {
+        "answer": "LT1",
+        "points": 17
+      },
+      {
+        "answer": "Sumo",
+        "points": 17
+      },
+      {
+        "answer": "TNT Run",
+        "points": 17
+      },
+      {
+        "answer": "Spear",
+        "points": 16
+      },
+      {
+        "answer": "Creeper",
+        "points": 16
+      },
+      {
+        "answer": "Elytra",
+        "points": 16
+      },
+      {
+        "answer": "Bow",
+        "points": 15
+      },
+      {
+        "answer": "Skywars",
+        "points": 15
+      },
+      {
+        "answer": "Spear Mace",
+        "points": 15
+      },
+      {
+        "answer": "Survival Games",
+        "points": 15
+      },
+      {
+        "answer": "Vanilla PvP",
+        "points": 15
+      },
+      {
+        "answer": "Cart",
+        "points": 14
+      },
+      {
+        "answer": "Diamond SMP",
+        "points": 14
+      },
+      {
+        "answer": "HT1",
+        "points": 14
+      },
+      {
+        "answer": "Bedwars",
+        "points": 13
+      },
+      {
+        "answer": "Pot",
+        "points": 13
+      },
+      {
+        "answer": "SMP",
+        "points": 13
+      },
+      {
+        "answer": "NethPot",
+        "points": 12
+      },
+      {
+        "answer": "Axe",
+        "points": 11
+      },
+      {
+        "answer": "Mace",
+        "points": 11
+      },
+      {
+        "answer": "UHC",
+        "points": 11
+      },
+      {
+        "answer": "Crystal PvP",
+        "points": 10
+      },
+      {
+        "answer": "Sword",
+        "points": 10
+      }
+    ]
+  },
+  {
+    "question": "Name something connected to cats",
+    "answers": [
+      {
+        "answer": "Creeper",
+        "points": 9
+      }
+    ]
+  },
+  {
+    "question": "Name a mob with green on it",
+    "answers": [
+      {
+        "answer": "Creeper",
+        "points": 8
+      }
+    ]
+  },
+  {
+    "question": "Name something with Gray in its name",
+    "answers": [
+      {
+        "answer": "Gray Candle",
+        "points": 16
+      }
+    ]
+  },
+  {
+    "question": "Name a block you mine with a pickaxe",
+    "answers": [
+      {
+        "answer": "Cobbled Deepslate Slab",
+        "points": 30
+      },
+      {
+        "answer": "Activator Rail",
+        "points": 25
+      },
+      {
+        "answer": "Baked Potato Brick Wall",
+        "points": 25
+      },
+      {
+        "answer": "Black Concrete",
+        "points": 25
+      },
+      {
+        "answer": "Black Concrete Slab",
+        "points": 25
+      },
+      {
+        "answer": "Black Concrete Stairs",
+        "points": 25
+      },
+      {
+        "answer": "Black Glazed Terracotta",
+        "points": 25
+      },
+      {
+        "answer": "Black Shulker Box",
+        "points": 25
+      },
+      {
+        "answer": "Black Terracotta",
+        "points": 25
+      },
+      {
+        "answer": "Blackstone Stairs",
+        "points": 25
+      },
+      {
+        "answer": "Block of Amber",
+        "points": 25
+      },
+      {
+        "answer": "Block of Coal (Joke)",
+        "points": 25
+      },
+      {
+        "answer": "Blue Concrete",
+        "points": 25
+      },
+      {
+        "answer": "Blue Concrete Slab",
+        "points": 25
+      },
+      {
+        "answer": "Blue Concrete Stairs",
+        "points": 25
+      },
+      {
+        "answer": "Blue Glazed Terracotta",
+        "points": 25
+      },
+      {
+        "answer": "Blue Shulker Box",
+        "points": 25
+      },
+      {
+        "answer": "Blue Terracotta",
+        "points": 25
+      },
+      {
+        "answer": "Brain Coral Block",
+        "points": 25
+      },
+      {
+        "answer": "Brittle Ice",
+        "points": 25
+      },
+      {
+        "answer": "Brown Concrete",
+        "points": 25
+      },
+      {
+        "answer": "Brown Concrete Slab",
+        "points": 25
+      },
+      {
+        "answer": "Brown Concrete Stairs",
+        "points": 25
+      },
+      {
+        "answer": "Brown Glazed Terracotta",
+        "points": 25
+      },
+      {
+        "answer": "Brown Shulker Box",
+        "points": 25
+      },
+      {
+        "answer": "Brown Terracotta",
+        "points": 25
+      },
+      {
+        "answer": "Bubble Coral Block",
+        "points": 25
+      },
+      {
+        "answer": "Calcite Pillar",
+        "points": 25
+      },
+      {
+        "answer": "Calcite Slab",
+        "points": 25
+      },
+      {
+        "answer": "Calcite Stairs",
+        "points": 25
+      },
+      {
+        "answer": "Calcite Wall",
+        "points": 25
+      },
+      {
+        "answer": "Charred Baked Potato Brick Wall",
+        "points": 25
+      },
+      {
+        "answer": "Chipped Anvil",
+        "points": 25
+      },
+      {
+        "answer": "Chiseled Cinnabar",
+        "points": 25
+      },
+      {
+        "answer": "Chiseled Copper",
+        "points": 25
+      },
+      {
+        "answer": "Chiseled Packed Ice",
+        "points": 25
+      },
+      {
+        "answer": "Chiseled Quartz Block",
+        "points": 25
+      },
+      {
+        "answer": "Chiseled Soulshale",
+        "points": 25
+      },
+      {
+        "answer": "Chiseled Sulfur",
+        "points": 25
+      },
+      {
+        "answer": "Cinnabar Brick Slab",
+        "points": 25
+      },
+      {
+        "answer": "Cinnabar Brick Stairs",
+        "points": 25
+      },
+      {
+        "answer": "Cinnabar Brick Wall",
+        "points": 25
+      },
+      {
+        "answer": "Cinnabar Slab",
+        "points": 25
+      },
+      {
+        "answer": "Cinnabar Stairs",
+        "points": 25
+      },
+      {
+        "answer": "Cinnabar Wall",
+        "points": 25
+      },
+      {
+        "answer": "Cobblestone Slab",
+        "points": 25
+      },
+      {
+        "answer": "Cobblestone Stairs",
+        "points": 25
+      },
+      {
+        "answer": "Cobblestone Wall",
+        "points": 25
+      },
+      {
+        "answer": "Compound Creator",
+        "points": 25
+      },
+      {
+        "answer": "Compressed Poisonous Potato Block",
+        "points": 25
+      },
+      {
+        "answer": "Copper Bars",
+        "points": 25
+      },
+      {
+        "answer": "Copper Bulb",
+        "points": 25
+      },
+      {
+        "answer": "Copper Chain",
+        "points": 25
+      },
+      {
+        "answer": "Copper Chest",
+        "points": 25
+      },
+      {
+        "answer": "Copper Door",
+        "points": 25
+      },
+      {
+        "answer": "Copper Golem Statue",
+        "points": 25
+      },
+      {
+        "answer": "Copper Lantern",
+        "points": 25
+      },
+      {
+        "answer": "Copper Trapdoor",
+        "points": 25
+      },
+      {
+        "answer": "Cracked Deepslate Tiles",
+        "points": 25
+      },
+      {
+        "answer": "Cursor",
+        "points": 25
+      },
+      {
+        "answer": "Cut Copper Slab",
+        "points": 25
+      },
+      {
+        "answer": "Cut Red Sandstone",
+        "points": 25
+      },
+      {
+        "answer": "Cut Red Sandstone Slab",
+        "points": 25
+      },
+      {
+        "answer": "Cut Sandstone Slab",
+        "points": 25
+      },
+      {
+        "answer": "Cyan Concrete",
+        "points": 25
+      },
+      {
+        "answer": "Cyan Concrete Slab",
+        "points": 25
+      },
+      {
+        "answer": "Cyan Concrete Stairs",
+        "points": 25
+      },
+      {
+        "answer": "Cyan Glazed Terracotta",
+        "points": 25
+      },
+      {
+        "answer": "Cyan Shulker Box",
+        "points": 25
+      },
+      {
+        "answer": "Cyan Terracotta",
+        "points": 25
+      },
+      {
+        "answer": "Damaged Anvil",
+        "points": 25
+      },
+      {
+        "answer": "Dark Prismarine Slab",
+        "points": 25
+      },
+      {
+        "answer": "Dark Prismarine Stairs",
+        "points": 25
+      },
+      {
+        "answer": "Dead Brain Coral",
+        "points": 25
+      },
+      {
+        "answer": "Dead Brain Coral Block",
+        "points": 25
+      },
+      {
+        "answer": "Dead Brain Coral Fan",
+        "points": 25
+      },
+      {
+        "answer": "Dead Bubble Coral",
+        "points": 25
+      },
+      {
+        "answer": "Dead Bubble Coral Block",
+        "points": 25
+      },
+      {
+        "answer": "Dead Bubble Coral Fan",
+        "points": 25
+      },
+      {
+        "answer": "Dead Fire Coral",
+        "points": 25
+      },
+      {
+        "answer": "Dead Fire Coral Block",
+        "points": 25
+      },
+      {
+        "answer": "Dead Fire Coral Fan",
+        "points": 25
+      },
+      {
+        "answer": "Dead Horn Coral",
+        "points": 25
+      },
+      {
+        "answer": "Dead Horn Coral Block",
+        "points": 25
+      },
+      {
+        "answer": "Dead Horn Coral Fan",
+        "points": 25
+      },
+      {
+        "answer": "Dead Tube Coral",
+        "points": 25
+      },
+      {
+        "answer": "Dead Tube Coral Block",
+        "points": 25
+      },
+      {
+        "answer": "Dead Tube Coral Fan",
+        "points": 25
+      },
+      {
+        "answer": "Deepslate Brick Slab",
+        "points": 25
+      },
+      {
+        "answer": "Deepslate Poisonous Potato Ore",
+        "points": 25
+      },
+      {
+        "answer": "Deepslate Tile Wall",
+        "points": 25
+      },
+      {
+        "answer": "Detector Rail",
+        "points": 25
+      },
+      {
+        "answer": "Diorite Slab",
+        "points": 25
+      },
+      {
+        "answer": "Diorite Stairs",
+        "points": 25
+      },
+      {
+        "answer": "Diorite Wall",
+        "points": 25
+      },
+      {
+        "answer": "Dispenser",
+        "points": 25
+      },
+      {
+        "answer": "Double Compressed Poisonous Potato Block",
+        "points": 25
+      },
+      {
+        "answer": "Dropper",
+        "points": 25
+      },
+      {
+        "answer": "Element Constructor",
+        "points": 25
+      },
+      {
+        "answer": "End Stone Brick Wall",
+        "points": 25
+      },
+      {
+        "answer": "Expired Baked Potato Brick Wall",
+        "points": 25
+      },
+      {
+        "answer": "Exposed Chiseled Copper",
+        "points": 25
+      },
+      {
+        "answer": "Exposed Copper",
+        "points": 25
+      },
+      {
+        "answer": "Exposed Copper Bars",
+        "points": 25
+      },
+      {
+        "answer": "Exposed Copper Bulb",
+        "points": 25
+      },
+      {
+        "answer": "Exposed Copper Chain",
+        "points": 25
+      },
+      {
+        "answer": "Exposed Copper Chest",
+        "points": 25
+      },
+      {
+        "answer": "Exposed Copper Door",
+        "points": 25
+      },
+      {
+        "answer": "Exposed Copper Golem Statue",
+        "points": 25
+      },
+      {
+        "answer": "Exposed Copper Grate",
+        "points": 25
+      },
+      {
+        "answer": "Exposed Copper Lantern",
+        "points": 25
+      },
+      {
+        "answer": "Exposed Copper Trapdoor",
+        "points": 25
+      },
+      {
+        "answer": "Exposed Cut Copper",
+        "points": 25
+      },
+      {
+        "answer": "Exposed Cut Copper Slab",
+        "points": 25
+      },
+      {
+        "answer": "Exposed Cut Copper Stairs",
+        "points": 25
+      },
+      {
+        "answer": "Exposed Lightning Rod",
+        "points": 25
+      },
+      {
+        "answer": "Fire Coral Block",
+        "points": 25
+      },
+      {
+        "answer": "Floatater",
+        "points": 25
+      },
+      {
+        "answer": "Granite Slab",
+        "points": 25
+      },
+      {
+        "answer": "Granite Stairs",
+        "points": 25
+      },
+      {
+        "answer": "Granite Wall",
+        "points": 25
+      },
+      {
+        "answer": "Gray Concrete",
+        "points": 25
+      },
+      {
+        "answer": "Gray Concrete Slab",
+        "points": 25
+      },
+      {
+        "answer": "Gray Concrete Stairs",
+        "points": 25
+      },
+      {
+        "answer": "Gray Glazed Terracotta",
+        "points": 25
+      },
+      {
+        "answer": "Gray Shulker Box",
+        "points": 25
+      },
+      {
+        "answer": "Gray Terracotta",
+        "points": 25
+      },
+      {
+        "answer": "Green Concrete",
+        "points": 25
+      },
+      {
+        "answer": "Green Concrete Slab",
+        "points": 25
+      },
+      {
+        "answer": "Green Concrete Stairs",
+        "points": 25
+      },
+      {
+        "answer": "Green Glazed Terracotta",
+        "points": 25
+      },
+      {
+        "answer": "Green Shulker Box",
+        "points": 25
+      },
+      {
+        "answer": "Green Terracotta",
+        "points": 25
+      },
+      {
+        "answer": "Heat Block",
+        "points": 25
+      },
+      {
+        "answer": "Heavy Weighted Pressure Plate",
+        "points": 25
+      },
+      {
+        "answer": "Horn Coral Block",
+        "points": 25
+      },
+      {
+        "answer": "Ice Crystal",
+        "points": 25
+      },
+      {
+        "answer": "Icicle",
+        "points": 25
+      },
+      {
+        "answer": "Infested Cracked Stone Bricks",
+        "points": 25
+      },
+      {
+        "answer": "Infested Mossy Stone Bricks",
+        "points": 25
+      },
+      {
+        "answer": "Iron Chain",
+        "points": 25
+      },
+      {
+        "answer": "Iron Door",
+        "points": 25
+      },
+      {
+        "answer": "Iron Trapdoor",
+        "points": 25
+      },
+      {
+        "answer": "Lab Table",
+        "points": 25
+      },
+      {
+        "answer": "Light Blue Concrete",
+        "points": 25
+      },
+      {
+        "answer": "Light Blue Concrete Slab",
+        "points": 25
+      },
+      {
+        "answer": "Light Blue Concrete Stairs",
+        "points": 25
+      },
+      {
+        "answer": "Light Blue Glazed Terracotta",
+        "points": 25
+      },
+      {
+        "answer": "Light Blue Shulker Box",
+        "points": 25
+      },
+      {
+        "answer": "Light Blue Terracotta",
+        "points": 25
+      },
+      {
+        "answer": "Obsidian",
+        "points": 14
+      }
+    ]
+  },
+  {
+    "question": "Name a block you can always walk through",
+    "answers": [
+      {
+        "answer": "Dead Fire Coral Fan",
+        "points": 30
+      },
+      {
+        "answer": "Activator Rail",
+        "points": 25
+      },
+      {
+        "answer": "Bamboo Shoot",
+        "points": 25
+      },
+      {
+        "answer": "Beetroot Seeds",
+        "points": 25
+      },
+      {
+        "answer": "Big Dripleaf Stem",
+        "points": 25
+      },
+      {
+        "answer": "Blue Torch",
+        "points": 25
+      },
+      {
+        "answer": "Brain Coral",
+        "points": 25
+      },
+      {
+        "answer": "Brain Coral Fan",
+        "points": 25
+      },
+      {
+        "answer": "Bubble Column",
+        "points": 25
+      },
+      {
+        "answer": "Bubble Coral",
+        "points": 25
+      },
+      {
+        "answer": "Bubble Coral Fan",
+        "points": 25
+      },
+      {
+        "answer": "Cave Air",
+        "points": 25
+      },
+      {
+        "answer": "Closed Eyeblossom",
+        "points": 25
+      },
+      {
+        "answer": "Crimson Fungus",
+        "points": 25
+      },
+      {
+        "answer": "Crimson Roots",
+        "points": 25
+      },
+      {
+        "answer": "Dead Brain Coral",
+        "points": 25
+      },
+      {
+        "answer": "Dead Brain Coral Fan",
+        "points": 25
+      },
+      {
+        "answer": "Dead Bubble Coral",
+        "points": 25
+      },
+      {
+        "answer": "Dead Bubble Coral Fan",
+        "points": 25
+      },
+      {
+        "answer": "Dead Fire Coral",
+        "points": 25
+      },
+      {
+        "answer": "Dead Horn Coral",
+        "points": 25
+      },
+      {
+        "answer": "Dead Horn Coral Fan",
+        "points": 25
+      },
+      {
+        "answer": "Dead Tube Coral",
+        "points": 25
+      },
+      {
+        "answer": "Dead Tube Coral Fan",
+        "points": 25
+      },
+      {
+        "answer": "Detector Rail",
+        "points": 25
+      },
+      {
+        "answer": "End Gateway",
+        "points": 25
+      },
+      {
+        "answer": "Fire Coral",
+        "points": 25
+      },
+      {
+        "answer": "Fire Coral Fan",
+        "points": 25
+      },
+      {
+        "answer": "Firefly Bush",
+        "points": 25
+      },
+      {
+        "answer": "Frogspawn",
+        "points": 25
+      },
+      {
+        "answer": "Glow Item Frame",
+        "points": 25
+      },
+      {
+        "answer": "Green Torch",
+        "points": 25
+      },
+      {
+        "answer": "Hanging Roots",
+        "points": 25
+      },
+      {
+        "answer": "Heavy Weighted Pressure Plate",
+        "points": 25
+      },
+      {
+        "answer": "Horn Coral",
+        "points": 25
+      },
+      {
+        "answer": "Horn Coral Fan",
+        "points": 25
+      },
+      {
+        "answer": "Light Weighted Pressure Plate",
+        "points": 25
+      },
+      {
+        "answer": "Mangrove Propagule",
+        "points": 25
+      },
+      {
+        "answer": "Melon Seeds",
+        "points": 25
+      },
+      {
+        "answer": "Nether Sprouts",
+        "points": 25
+      },
+      {
+        "answer": "Nether Wart",
+        "points": 25
+      },
+      {
+        "answer": "Open Eyeblossom",
+        "points": 25
+      },
+      {
+        "answer": "Orange Tulip",
+        "points": 25
+      },
+      {
+        "answer": "Pink Petals",
+        "points": 25
+      },
+      {
+        "answer": "Pink Tulip",
+        "points": 25
+      },
+      {
+        "answer": "Pitcher Crop",
+        "points": 25
+      },
+      {
+        "answer": "Pitcher Plant",
+        "points": 25
+      },
+      {
+        "answer": "Polished Blackstone Button",
+        "points": 25
+      },
+      {
+        "answer": "Polished Blackstone Pressure Plate",
+        "points": 25
+      },
+      {
+        "answer": "Powered Rail",
+        "points": 25
+      },
+      {
+        "answer": "Pumpkin Seeds",
+        "points": 25
+      },
+      {
+        "answer": "Purple Torch",
+        "points": 25
+      },
+      {
+        "answer": "Red Shrub",
+        "points": 25
+      },
+      {
+        "answer": "Red Torch",
+        "points": 25
+      },
+      {
+        "answer": "Resin Clump",
+        "points": 25
+      },
+      {
+        "answer": "Spore Blossom",
+        "points": 25
+      },
+      {
+        "answer": "Stone Pressure Plate",
+        "points": 25
+      },
+      {
+        "answer": "Tall Seagrass",
+        "points": 25
+      },
+      {
+        "answer": "Torchflower Seeds",
+        "points": 25
+      },
+      {
+        "answer": "Tripwire Hook",
+        "points": 25
+      },
+      {
+        "answer": "Tube Coral",
+        "points": 25
+      },
+      {
+        "answer": "Tube Coral Fan",
+        "points": 25
+      },
+      {
+        "answer": "Underwater Torch",
+        "points": 25
+      },
+      {
+        "answer": "Void Air",
+        "points": 25
+      },
+      {
+        "answer": "Warped Fungus",
+        "points": 25
+      },
+      {
+        "answer": "Warped Roots",
+        "points": 25
+      },
+      {
+        "answer": "Wildflowers",
+        "points": 25
+      },
+      {
+        "answer": "Lilac",
+        "points": 24
+      },
+      {
+        "answer": "Pale Hanging Moss",
+        "points": 24
+      },
+      {
+        "answer": "Red Tulip",
+        "points": 24
+      },
+      {
+        "answer": "Short Dry Grass",
+        "points": 24
+      },
+      {
+        "answer": "Soul Fire",
+        "points": 24
+      },
+      {
+        "answer": "Weeping Vines",
+        "points": 24
+      },
+      {
+        "answer": "Wither Rose",
+        "points": 24
+      },
+      {
+        "answer": "Allium",
+        "points": 23
+      },
+      {
+        "answer": "Azure Bluet",
+        "points": 23
+      },
+      {
+        "answer": "Blue Orchid",
+        "points": 23
+      },
+      {
+        "answer": "Carrot",
+        "points": 23
+      },
+      {
+        "answer": "End Portal",
+        "points": 23
+      },
+      {
+        "answer": "Hanging Sign",
+        "points": 23
+      },
+      {
+        "answer": "Oxeye Daisy",
+        "points": 23
+      },
+      {
+        "answer": "Peony",
+        "points": 23
+      },
+      {
+        "answer": "Potato",
+        "points": 23
+      },
+      {
+        "answer": "Sculk Vein",
+        "points": 23
+      },
+      {
+        "answer": "Tall Dry Grass",
+        "points": 23
+      },
+      {
+        "answer": "Copper Torch",
+        "points": 22
+      },
+      {
+        "answer": "Small Dripleaf",
+        "points": 22
+      },
+      {
+        "answer": "Soul Torch",
+        "points": 22
+      },
+      {
+        "answer": "Sunflower",
+        "points": 22
+      },
+      {
+        "answer": "Torchflower",
+        "points": 22
+      },
+      {
+        "answer": "White Tulip",
+        "points": 22
+      },
+      {
+        "answer": "Cornflower",
+        "points": 21
+      },
+      {
+        "answer": "Dead Bush",
+        "points": 21
+      },
+      {
+        "answer": "Glow Berries",
+        "points": 21
+      },
+      {
+        "answer": "Glow Lichen",
+        "points": 21
+      },
+      {
+        "answer": "Golden Dandelion",
+        "points": 21
+      },
+      {
+        "answer": "Item Frame",
+        "points": 21
+      },
+      {
+        "answer": "Lily of the Valley",
+        "points": 21
+      },
+      {
+        "answer": "Redstone Torch",
+        "points": 21
+      },
+      {
+        "answer": "Rose Bush",
+        "points": 21
+      },
+      {
+        "answer": "Twisting Vines",
+        "points": 21
+      },
+      {
+        "answer": "Bush",
+        "points": 20
+      },
+      {
+        "answer": "Cactus Flower",
+        "points": 20
+      },
+      {
+        "answer": "Leaf Litter",
+        "points": 20
+      },
+      {
+        "answer": "Stone Button",
+        "points": 20
+      },
+      {
+        "answer": "Brown Mushroom",
+        "points": 18
+      },
+      {
+        "answer": "Light",
+        "points": 18
+      },
+      {
+        "answer": "Red Mushroom",
+        "points": 18
+      },
+      {
+        "answer": "Seagrass",
+        "points": 18
+      },
+      {
+        "answer": "Structure Void",
+        "points": 18
+      },
+      {
+        "answer": "Kelp",
+        "points": 17
+      },
+      {
+        "answer": "Large Fern",
+        "points": 17
+      },
+      {
+        "answer": "Lever",
+        "points": 17
+      },
+      {
+        "answer": "Painting",
+        "points": 17
+      },
+      {
+        "answer": "String",
+        "points": 17
+      },
+      {
+        "answer": "Wheat Seeds",
+        "points": 17
+      },
+      {
+        "answer": "Fern",
+        "points": 16
+      },
+      {
+        "answer": "Nether Portal",
+        "points": 16
+      },
+      {
+        "answer": "Snow",
+        "points": 16
+      },
+      {
+        "answer": "Sweet Berries",
+        "points": 16
+      },
+      {
+        "answer": "Air",
+        "points": 15
+      },
+      {
+        "answer": "Banner",
+        "points": 15
+      },
+      {
+        "answer": "Button",
+        "points": 15
+      },
+      {
+        "answer": "Fire",
+        "points": 15
+      },
+      {
+        "answer": "Lava",
+        "points": 15
+      },
+      {
+        "answer": "Pressure Plate",
+        "points": 15
+      },
+      {
+        "answer": "Rail",
+        "points": 15
+      },
+      {
+        "answer": "Redstone Dust",
+        "points": 15
+      },
+      {
+        "answer": "Sugar Cane",
+        "points": 15
+      },
+      {
+        "answer": "Sapling",
+        "points": 14
+      },
+      {
+        "answer": "Dandelion",
+        "points": 13
+      },
+      {
+        "answer": "Powder Snow",
+        "points": 13
+      },
+      {
+        "answer": "Tall Grass",
+        "points": 13
+      },
+      {
+        "answer": "Vines",
+        "points": 13
+      },
+      {
+        "answer": "Poppy",
+        "points": 12
+      },
+      {
+        "answer": "Sign",
+        "points": 12
+      },
+      {
+        "answer": "Water",
+        "points": 12
+      },
+      {
+        "answer": "Torch",
+        "points": 11
+      },
+      {
+        "answer": "Cobweb",
+        "points": 10
+      },
+      {
+        "answer": "Short Grass",
+        "points": 10
+      }
+    ]
+  },
+  {
+    "question": "Name something you can bring back from an End city raid",
+    "answers": [
+      {
+        "answer": "Iron Boots",
+        "points": 30
+      },
+      {
+        "answer": "Iron Leggings",
+        "points": 23
+      },
+      {
+        "answer": "Iron Shovel",
+        "points": 22
+      },
+      {
+        "answer": "Ladder",
+        "points": 22
+      },
+      {
+        "answer": "Iron Helmet",
+        "points": 21
+      },
+      {
+        "answer": "Diamond Spear",
+        "points": 20
+      },
+      {
+        "answer": "Magenta Banner",
+        "points": 20
+      },
+      {
+        "answer": "Magenta Stained Glass",
+        "points": 20
+      },
+      {
+        "answer": "Purpur Slab",
+        "points": 20
+      },
+      {
+        "answer": "Diamond Shovel",
+        "points": 19
+      },
+      {
+        "answer": "Iron Pickaxe",
+        "points": 19
+      },
+      {
+        "answer": "Iron Sword",
+        "points": 19
+      },
+      {
+        "answer": "Item Frame",
+        "points": 19
+      },
+      {
+        "answer": "Potion of Healing",
+        "points": 19
+      },
+      {
+        "answer": "Horse Armor",
+        "points": 18
+      },
+      {
+        "answer": "Iron Chestplate",
+        "points": 18
+      },
+      {
+        "answer": "Obsidian",
+        "points": 18
+      },
+      {
+        "answer": "Purpur Stairs",
+        "points": 18
+      },
+      {
+        "answer": "Chest",
+        "points": 17
+      },
+      {
+        "answer": "Diamond Boots",
+        "points": 17
+      },
+      {
+        "answer": "Diamond Helmet",
+        "points": 17
+      },
+      {
+        "answer": "Diamond Leggings",
+        "points": 17
+      },
+      {
+        "answer": "Saddle",
+        "points": 17
+      },
+      {
+        "answer": "Spire Armor Trim",
+        "points": 17
+      },
+      {
+        "answer": "Brewing Stand",
+        "points": 16
+      },
+      {
+        "answer": "Emerald",
+        "points": 16
+      },
+      {
+        "answer": "End Stone",
+        "points": 16
+      },
+      {
+        "answer": "Gold Ingot",
+        "points": 16
+      },
+      {
+        "answer": "Iron Ingot",
+        "points": 16
+      },
+      {
+        "answer": "Potion",
+        "points": 16
+      },
+      {
+        "answer": "Purpur Pillar",
+        "points": 16
+      },
+      {
+        "answer": "Beetroot Seeds",
+        "points": 15
+      },
+      {
+        "answer": "Diamond Pickaxe",
+        "points": 15
+      },
+      {
+        "answer": "End Stone Bricks",
+        "points": 15
+      },
+      {
+        "answer": "Ender Chest",
+        "points": 15
+      },
+      {
+        "answer": "Diamond Sword",
+        "points": 14
+      },
+      {
+        "answer": "Diamond Chestplate",
+        "points": 13
+      },
+      {
+        "answer": "Diamond",
+        "points": 12
+      },
+      {
+        "answer": "Purpur Block",
+        "points": 12
+      },
+      {
+        "answer": "Dragon Head",
+        "points": 11
+      },
+      {
+        "answer": "End Rod",
+        "points": 11
+      },
+      {
+        "answer": "Shulker Shell",
+        "points": 10
+      },
+      {
+        "answer": "Elytra",
+        "points": 8
+      }
+    ]
+  },
+  {
+    "question": "Name an item you craft with something you had to smelt first",
+    "answers": [
+      {
+        "answer": "Smooth Sandstone Stairs",
+        "points": 30
+      },
+      {
+        "answer": "Activator Rail",
+        "points": 25
+      },
+      {
+        "answer": "Baked Potato Bricks",
+        "points": 25
+      },
+      {
+        "answer": "Brush",
+        "points": 25
+      },
+      {
+        "answer": "Charred Baked Potato Brick Slab",
+        "points": 25
+      },
+      {
+        "answer": "Copper Lantern",
+        "points": 25
+      },
+      {
+        "answer": "Copper Shovel",
+        "points": 25
+      },
+      {
+        "answer": "Copper Throwing Disc",
+        "points": 25
+      },
+      {
+        "answer": "Copper Trapdoor",
+        "points": 25
+      },
+      {
+        "answer": "Crossbow",
+        "points": 25
+      },
+      {
+        "answer": "Daylight Detector",
+        "points": 25
+      },
+      {
+        "answer": "Decorated Pot",
+        "points": 25
+      },
+      {
+        "answer": "Detector Rail",
+        "points": 25
+      },
+      {
+        "answer": "Expired Baked Potato Bricks",
+        "points": 25
+      },
+      {
+        "answer": "Eye of Exit",
+        "points": 25
+      },
+      {
+        "answer": "Fire Charge",
+        "points": 25
+      },
+      {
+        "answer": "Frying Table",
+        "points": 25
+      },
+      {
+        "answer": "Glistering Melon Slice",
+        "points": 25
+      },
+      {
+        "answer": "Golden Dandelion",
+        "points": 25
+      },
+      {
+        "answer": "Golden Poisonous Potato",
+        "points": 25
+      },
+      {
+        "answer": "Golden Throwing Disc",
+        "points": 25
+      },
+      {
+        "answer": "Green Balloon",
+        "points": 25
+      },
+      {
+        "answer": "Green Bundle",
+        "points": 25
+      },
+      {
+        "answer": "Green Candle",
+        "points": 25
+      },
+      {
+        "answer": "Green Carpet",
+        "points": 25
+      },
+      {
+        "answer": "Green Concrete Powder",
+        "points": 25
+      },
+      {
+        "answer": "Green Cushion",
+        "points": 25
+      },
+      {
+        "answer": "Green Shulker Box",
+        "points": 25
+      },
+      {
+        "answer": "Green Stained Glass Pane",
+        "points": 25
+      },
+      {
+        "answer": "Green Wool Slab",
+        "points": 25
+      },
+      {
+        "answer": "Green Wool Stairs",
+        "points": 25
+      },
+      {
+        "answer": "Hardened Glass",
+        "points": 25
+      },
+      {
+        "answer": "Harness",
+        "points": 25
+      },
+      {
+        "answer": "Heavy Weighted Pressure Plate",
+        "points": 25
+      },
+      {
+        "answer": "Host Armor Trim",
+        "points": 25
+      },
+      {
+        "answer": "Light Weighted Pressure Plate",
+        "points": 25
+      },
+      {
+        "answer": "Lime Balloon",
+        "points": 25
+      },
+      {
+        "answer": "Lime Bed",
+        "points": 25
+      },
+      {
+        "answer": "Lime Bundle",
+        "points": 25
+      },
+      {
+        "answer": "Lime Candle",
+        "points": 25
+      },
+      {
+        "answer": "Lime Carpet",
+        "points": 25
+      },
+      {
+        "answer": "Lime Concrete Powder",
+        "points": 25
+      },
+      {
+        "answer": "Lime Cushion",
+        "points": 25
+      },
+      {
+        "answer": "Lime Dye",
+        "points": 25
+      },
+      {
+        "answer": "Lime Shulker Box",
+        "points": 25
+      },
+      {
+        "answer": "Lime Stained Glass Pane",
+        "points": 25
+      },
+      {
+        "answer": "Lime Wool Slab",
+        "points": 25
+      },
+      {
+        "answer": "Lime Wool Stairs",
+        "points": 25
+      },
+      {
+        "answer": "Lodestone",
+        "points": 25
+      },
+      {
+        "answer": "Name Tag",
+        "points": 25
+      },
+      {
+        "answer": "Nether Brick Fence",
+        "points": 25
+      },
+      {
+        "answer": "Poisonous Potato Cutter",
+        "points": 25
+      },
+      {
+        "answer": "Potato Battery",
+        "points": 25
+      },
+      {
+        "answer": "Potato Refinery",
+        "points": 25
+      },
+      {
+        "answer": "Potone Slab",
+        "points": 25
+      },
+      {
+        "answer": "Purpur Block",
+        "points": 25
+      },
+      {
+        "answer": "Rabbit Stew",
+        "points": 25
+      },
+      {
+        "answer": "Raiser Armor Trim",
+        "points": 25
+      },
+      {
+        "answer": "Red Nether Bricks",
+        "points": 25
+      },
+      {
+        "answer": "Resin Bricks",
+        "points": 25
+      },
+      {
+        "answer": "Saddle",
+        "points": 25
+      },
+      {
+        "answer": "Shaper Armor Trim",
+        "points": 25
+      },
+      {
+        "answer": "Smithing Table",
+        "points": 25
+      },
+      {
+        "answer": "Smooth Quartz Slab",
+        "points": 25
+      },
+      {
+        "answer": "Smooth Quartz Stairs",
+        "points": 25
+      },
+      {
+        "answer": "Smooth Red Sandstone Slab",
+        "points": 25
+      },
+      {
+        "answer": "Smooth Red Sandstone Stairs",
+        "points": 25
+      },
+      {
+        "answer": "Smooth Sandstone Slab",
+        "points": 25
+      },
+      {
+        "answer": "Soul Lantern",
+        "points": 25
+      },
+      {
+        "answer": "Soul Torch",
+        "points": 25
+      },
+      {
+        "answer": "Stone Button",
+        "points": 25
+      },
+      {
+        "answer": "Stone Pressure Plate",
+        "points": 25
+      },
+      {
+        "answer": "Tinted Glass",
+        "points": 25
+      },
+      {
+        "answer": "Tripwire Hook",
+        "points": 25
+      },
+      {
+        "answer": "Wayfinder Armor Trim",
+        "points": 25
+      },
+      {
+        "answer": "Copper Chain",
+        "points": 24
+      },
+      {
+        "answer": "Copper Chest",
+        "points": 24
+      },
+      {
+        "answer": "Cyan Dye",
+        "points": 24
+      },
+      {
+        "answer": "End Crystal",
+        "points": 24
+      },
+      {
+        "answer": "End Rod",
+        "points": 24
+      },
+      {
+        "answer": "Golden Leggings",
+        "points": 24
+      },
+      {
+        "answer": "Golden Shovel",
+        "points": 24
+      },
+      {
+        "answer": "Lightning Rod",
+        "points": 24
+      },
+      {
+        "answer": "Lime Wool",
+        "points": 24
+      },
+      {
+        "answer": "Spyglass",
+        "points": 24
+      },
+      {
+        "answer": "Copper Axe",
+        "points": 23
+      },
+      {
+        "answer": "Copper Boots",
+        "points": 23
+      },
+      {
+        "answer": "Copper Nugget",
+        "points": 23
+      },
+      {
+        "answer": "Crafter",
+        "points": 23
+      },
+      {
+        "answer": "Gold Nugget",
+        "points": 23
+      },
+      {
+        "answer": "Green Bed",
+        "points": 23
+      },
+      {
+        "answer": "Iron Throwing Disc",
+        "points": 23
+      },
+      {
+        "answer": "Iron Trapdoor",
+        "points": 23
+      },
+      {
+        "answer": "Terracotta",
+        "points": 23
+      },
+      {
+        "answer": "Beacon",
+        "points": 22
+      },
+      {
+        "answer": "Copper Chestplate",
+        "points": 22
+      },
+      {
+        "answer": "Copper Leggings",
+        "points": 22
+      },
+      {
+        "answer": "Golden Axe",
+        "points": 22
+      },
+      {
+        "answer": "Golden Boots",
+        "points": 22
+      },
+      {
+        "answer": "Golden Spear",
+        "points": 22
+      },
+      {
+        "answer": "Green Wool",
+        "points": 22
+      },
+      {
+        "answer": "Redstone Comparator",
+        "points": 22
+      },
+      {
+        "answer": "Redstone Repeater",
+        "points": 22
+      },
+      {
+        "answer": "Stained Glass",
+        "points": 22
+      },
+      {
+        "answer": "Copper Helmet",
+        "points": 21
+      },
+      {
+        "answer": "Copper Spear",
+        "points": 21
+      },
+      {
+        "answer": "Golden Helmet",
+        "points": 21
+      },
+      {
+        "answer": "Golden Hoe",
+        "points": 21
+      },
+      {
+        "answer": "Lantern",
+        "points": 21
+      },
+      {
+        "answer": "Stone Stairs",
+        "points": 21
+      },
+      {
+        "answer": "Copper Hoe",
+        "points": 20
+      },
+      {
+        "answer": "Golden Chestplate",
+        "points": 20
+      },
+      {
+        "answer": "Shield",
+        "points": 20
+      },
+      {
+        "answer": "Stone Slab",
+        "points": 20
+      },
+      {
+        "answer": "Block of Netherite",
+        "points": 19
+      },
+      {
+        "answer": "Campfire",
+        "points": 19
+      },
+      {
+        "answer": "Copper Bars",
+        "points": 19
+      },
+      {
+        "answer": "Copper Door",
+        "points": 19
+      },
+      {
+        "answer": "Iron Boots",
+        "points": 19
+      },
+      {
+        "answer": "Iron Chain",
+        "points": 19
+      },
+      {
+        "answer": "Iron Leggings",
+        "points": 19
+      },
+      {
+        "answer": "Iron Nugget",
+        "points": 19
+      },
+      {
+        "answer": "Iron Spear",
+        "points": 19
+      },
+      {
+        "answer": "Stonecutter",
+        "points": 19
+      },
+      {
+        "answer": "Clock",
+        "points": 18
+      },
+      {
+        "answer": "Copper Ingot",
+        "points": 18
+      },
+      {
+        "answer": "Copper Sword",
+        "points": 18
+      },
+      {
+        "answer": "Copper Torch",
+        "points": 18
+      },
+      {
+        "answer": "Flint and Steel",
+        "points": 18
+      },
+      {
+        "answer": "Flower Pot",
+        "points": 18
+      },
+      {
+        "answer": "Golden Sword",
+        "points": 18
+      },
+      {
+        "answer": "Iron Axe",
+        "points": 18
+      },
+      {
+        "answer": "Iron Hoe",
+        "points": 18
+      },
+      {
+        "answer": "Iron Shovel",
+        "points": 18
+      },
+      {
+        "answer": "Nether Bricks",
+        "points": 18
+      },
+      {
+        "answer": "Powered Rail",
+        "points": 18
+      },
+      {
+        "answer": "Torch",
+        "points": 18
+      },
+      {
+        "answer": "Block of Copper",
+        "points": 17
+      },
+      {
+        "answer": "Block of Gold",
+        "points": 17
+      },
+      {
+        "answer": "Dried Kelp Block",
+        "points": 17
+      },
+      {
+        "answer": "Glass Bottle",
+        "points": 17
+      },
+      {
+        "answer": "Golden Carrot",
+        "points": 17
+      },
+      {
+        "answer": "Iron Helmet",
+        "points": 17
+      },
+      {
+        "answer": "Piston",
+        "points": 17
+      },
+      {
+        "answer": "Smooth Stone Slab",
+        "points": 16
+      },
+      {
+        "answer": "Cauldron",
+        "points": 16
+      },
+      {
+        "answer": "Copper Pickaxe",
+        "points": 16
+      },
+      {
+        "answer": "Golden Apple",
+        "points": 16
+      },
+      {
+        "answer": "Shears",
+        "points": 16
+      },
+      {
+        "answer": "Anvil",
+        "points": 15
+      }
+    ]
+  },
+  {
+    "question": "Name something in the Tools & Utilities creative tab",
+    "answers": [
+      {
+        "answer": "Bucket of Salmon",
+        "points": 30
+      },
+      {
+        "answer": "Acacia Boat with Chest",
+        "points": 25
+      },
+      {
+        "answer": "Activator Rail",
+        "points": 25
+      },
+      {
+        "answer": "And Action! Music Disc",
+        "points": 25
+      },
+      {
+        "answer": "Bamboo Raft",
+        "points": 25
+      },
+      {
+        "answer": "Bamboo Raft with Chest",
+        "points": 25
+      },
+      {
+        "answer": "Birch Boat",
+        "points": 25
+      },
+      {
+        "answer": "Birch Boat with Chest",
+        "points": 25
+      },
+      {
+        "answer": "Black Bundle",
+        "points": 25
+      },
+      {
+        "answer": "Black Harness",
+        "points": 25
+      },
+      {
+        "answer": "Blue Bundle",
+        "points": 25
+      },
+      {
+        "answer": "Blue Harness",
+        "points": 25
+      },
+      {
+        "answer": "Brown Bundle",
+        "points": 25
+      },
+      {
+        "answer": "Brown Harness",
+        "points": 25
+      },
+      {
+        "answer": "Bucket of Axolotl",
+        "points": 25
+      },
+      {
+        "answer": "Bucket of Sulfur Cube",
+        "points": 25
+      },
+      {
+        "answer": "Bucket of Tropical Fish",
+        "points": 25
+      },
+      {
+        "answer": "Cherry Boat",
+        "points": 25
+      },
+      {
+        "answer": "Cherry Boat with Chest",
+        "points": 25
+      },
+      {
+        "answer": "Cyan Bundle",
+        "points": 25
+      },
+      {
+        "answer": "Cyan Harness",
+        "points": 25
+      },
+      {
+        "answer": "Dark Oak Boat",
+        "points": 25
+      },
+      {
+        "answer": "Dark Oak Boat with Chest",
+        "points": 25
+      },
+      {
+        "answer": "Empty Locator Map",
+        "points": 25
+      },
+      {
+        "answer": "Eye of Exit",
+        "points": 25
+      },
+      {
+        "answer": "Goat Horn",
+        "points": 25
+      },
+      {
+        "answer": "Golden Shovel",
+        "points": 25
+      },
+      {
+        "answer": "Gray Bundle",
+        "points": 25
+      },
+      {
+        "answer": "Gray Harness",
+        "points": 25
+      },
+      {
+        "answer": "Green Bundle",
+        "points": 25
+      },
+      {
+        "answer": "Green Harness",
+        "points": 25
+      },
+      {
+        "answer": "Jungle Boat",
+        "points": 25
+      },
+      {
+        "answer": "Jungle Boat with Chest",
+        "points": 25
+      },
+      {
+        "answer": "Light Gray Bundle",
+        "points": 25
+      },
+      {
+        "answer": "Light Gray Harness",
+        "points": 25
+      },
+      {
+        "answer": "Lime Bundle",
+        "points": 25
+      },
+      {
+        "answer": "Lime Harness",
+        "points": 25
+      },
+      {
+        "answer": "Magenta Bundle",
+        "points": 25
+      },
+      {
+        "answer": "Magenta Harness",
+        "points": 25
+      },
+      {
+        "answer": "Mangrove Boat",
+        "points": 25
+      },
+      {
+        "answer": "Mangrove Boat with Chest",
+        "points": 25
+      },
+      {
+        "answer": "Minecart with Chest",
+        "points": 25
+      },
+      {
+        "answer": "Minecart with Hopper",
+        "points": 25
+      },
+      {
+        "answer": "Music Disc: 11",
+        "points": 25
+      },
+      {
+        "answer": "Music Disc: 13",
+        "points": 25
+      },
+      {
+        "answer": "Music Disc: 5",
+        "points": 25
+      },
+      {
+        "answer": "Music Disc: Bounce",
+        "points": 25
+      },
+      {
+        "answer": "Music Disc: Cat",
+        "points": 25
+      },
+      {
+        "answer": "Music Disc: Chirp",
+        "points": 25
+      },
+      {
+        "answer": "Music Disc: Creator",
+        "points": 25
+      },
+      {
+        "answer": "Music Disc: Creator (Music Box)",
+        "points": 25
+      },
+      {
+        "answer": "Music Disc: Far",
+        "points": 25
+      },
+      {
+        "answer": "Music Disc: Flurry",
+        "points": 25
+      },
+      {
+        "answer": "Music Disc: Mall",
+        "points": 25
+      },
+      {
+        "answer": "Music Disc: Mellohi",
+        "points": 25
+      },
+      {
+        "answer": "Music Disc: Otherside",
+        "points": 25
+      },
+      {
+        "answer": "Music Disc: Pigstep",
+        "points": 25
+      },
+      {
+        "answer": "Music Disc: Precipice",
+        "points": 25
+      },
+      {
+        "answer": "Music Disc: Relic",
+        "points": 25
+      },
+      {
+        "answer": "Music Disc: Stal",
+        "points": 25
+      },
+      {
+        "answer": "Music Disc: Strad",
+        "points": 25
+      },
+      {
+        "answer": "Music Disc: Tears",
+        "points": 25
+      },
+      {
+        "answer": "Music Disc: Wait",
+        "points": 25
+      },
+      {
+        "answer": "Music Disc: Ward",
+        "points": 25
+      },
+      {
+        "answer": "Netherite Shovel",
+        "points": 25
+      },
+      {
+        "answer": "Orange Bundle",
+        "points": 25
+      },
+      {
+        "answer": "Orange Harness",
+        "points": 25
+      },
+      {
+        "answer": "Pale Oak Boat",
+        "points": 25
+      },
+      {
+        "answer": "Pale Oak Boat with Chest",
+        "points": 25
+      },
+      {
+        "answer": "Pink Bundle",
+        "points": 25
+      },
+      {
+        "answer": "Pink Harness",
+        "points": 25
+      },
+      {
+        "answer": "Poisonous Polytra",
+        "points": 25
+      },
+      {
+        "answer": "Poplar Boat",
+        "points": 25
+      },
+      {
+        "answer": "Poplar Boat with Chest",
+        "points": 25
+      },
+      {
+        "answer": "Powder Snow Bucket",
+        "points": 25
+      },
+      {
+        "answer": "Powered Rail",
+        "points": 25
+      },
+      {
+        "answer": "Purple Bundle",
+        "points": 25
+      },
+      {
+        "answer": "Purple Harness",
+        "points": 25
+      },
+      {
+        "answer": "Rail",
+        "points": 25
+      },
+      {
+        "answer": "Red Bundle",
+        "points": 25
+      },
+      {
+        "answer": "Red Harness",
+        "points": 25
+      },
+      {
+        "answer": "Spruce Boat",
+        "points": 25
+      },
+      {
+        "answer": "Spruce Boat with Chest",
+        "points": 25
+      },
+      {
+        "answer": "White Bundle",
+        "points": 25
+      },
+      {
+        "answer": "White Harness",
+        "points": 25
+      },
+      {
+        "answer": "Yellow Bundle",
+        "points": 25
+      },
+      {
+        "answer": "Yellow Harness",
+        "points": 25
+      },
+      {
+        "answer": "Golden Pickaxe",
+        "points": 24
+      },
+      {
+        "answer": "Iron Shovel",
+        "points": 24
+      },
+      {
+        "answer": "Golden Axe",
+        "points": 23
+      },
+      {
+        "answer": "Lava Bucket",
+        "points": 23
+      },
+      {
+        "answer": "Wooden Axe",
+        "points": 23
+      },
+      {
+        "answer": "Bone Meal",
+        "points": 19
+      },
+      {
+        "answer": "Book and Quill",
+        "points": 19
+      },
+      {
+        "answer": "Bucket of Cod",
+        "points": 19
+      },
+      {
+        "answer": "Bucket of Pufferfish",
+        "points": 19
+      },
+      {
+        "answer": "Bundle",
+        "points": 19
+      },
+      {
+        "answer": "Detector Rail",
+        "points": 19
+      },
+      {
+        "answer": "Diamond Axe",
+        "points": 19
+      },
+      {
+        "answer": "Empty Map",
+        "points": 19
+      },
+      {
+        "answer": "Light Blue Harness",
+        "points": 19
+      },
+      {
+        "answer": "Minecart",
+        "points": 19
+      },
+      {
+        "answer": "Minecart with Furnace",
+        "points": 19
+      },
+      {
+        "answer": "Music Disc: Blocks",
+        "points": 19
+      },
+      {
+        "answer": "Music Disc: Lava Chicken",
+        "points": 19
+      },
+      {
+        "answer": "Name Tag",
+        "points": 19
+      },
+      {
+        "answer": "Oak Boat",
+        "points": 19
+      },
+      {
+        "answer": "Oak Boat with Chest",
+        "points": 19
+      },
+      {
+        "answer": "Recovery Compass",
+        "points": 19
+      },
+      {
+        "answer": "Stone Axe",
+        "points": 19
+      },
+      {
+        "answer": "Stone Hoe",
+        "points": 19
+      },
+      {
+        "answer": "Wooden Shovel",
+        "points": 19
+      },
+      {
+        "answer": "Diamond Shovel",
+        "points": 18
+      },
+      {
+        "answer": "Netherite Pickaxe",
+        "points": 18
+      },
+      {
+        "answer": "Stone Pickaxe",
+        "points": 18
+      },
+      {
+        "answer": "Acacia Boat",
+        "points": 17
+      },
+      {
+        "answer": "Clock",
+        "points": 17
+      },
+      {
+        "answer": "Copper Shovel",
+        "points": 17
+      },
+      {
+        "answer": "Elytra",
+        "points": 17
+      },
+      {
+        "answer": "Ender Pearl",
+        "points": 17
+      },
+      {
+        "answer": "Eye of Ender",
+        "points": 17
+      },
+      {
+        "answer": "Iron Axe",
+        "points": 17
+      },
+      {
+        "answer": "Iron Hoe",
+        "points": 17
+      },
+      {
+        "answer": "Iron Pickaxe",
+        "points": 17
+      },
+      {
+        "answer": "Light Blue Bundle",
+        "points": 17
+      },
+      {
+        "answer": "Milk Bucket",
+        "points": 17
+      },
+      {
+        "answer": "Minecart with TNT",
+        "points": 17
+      },
+      {
+        "answer": "Netherite Axe",
+        "points": 17
+      },
+      {
+        "answer": "Stone Shovel",
+        "points": 17
+      },
+      {
+        "answer": "Water Bucket",
+        "points": 17
+      },
+      {
+        "answer": "Bucket of Tadpole",
+        "points": 16
+      },
+      {
+        "answer": "Copper Pickaxe",
+        "points": 16
+      },
+      {
+        "answer": "Saddle",
+        "points": 16
+      },
+      {
+        "answer": "Spyglass",
+        "points": 16
+      },
+      {
+        "answer": "Wooden Pickaxe",
+        "points": 15
+      },
+      {
+        "answer": "Brush",
+        "points": 15
+      },
+      {
+        "answer": "Carrot on a Stick",
+        "points": 15
+      },
+      {
+        "answer": "Compass",
+        "points": 15
+      },
+      {
+        "answer": "Copper Axe",
+        "points": 15
+      },
+      {
+        "answer": "Fire Charge",
+        "points": 15
+      },
+      {
+        "answer": "Firework Rocket",
+        "points": 15
+      },
+      {
+        "answer": "Lead",
+        "points": 15
+      },
+      {
+        "answer": "Netherite Hoe",
+        "points": 15
+      },
+      {
+        "answer": "Wind Charge",
+        "points": 15
+      },
+      {
+        "answer": "Wooden Hoe",
+        "points": 15
+      },
+      {
+        "answer": "Diamond Hoe",
+        "points": 14
+      },
+      {
+        "answer": "Diamond Pickaxe",
+        "points": 14
+      },
+      {
+        "answer": "Bucket",
+        "points": 13
+      },
+      {
+        "answer": "Fishing Rod",
+        "points": 13
+      },
+      {
+        "answer": "Golden Hoe",
+        "points": 13
+      }
+    ]
+  },
+  {
+    "question": "Name something a Wandering Trader sells",
+    "answers": [
+      {
+        "answer": "Green Dye",
+        "points": 13
+      }
+    ]
+  },
+  {
+    "question": "Name a removed, unused or scrapped mob",
+    "answers": [
+      {
+        "answer": "Meerkat",
+        "points": 30
+      },
+      {
+        "answer": "daisy cow",
+        "points": 25
+      },
+      {
+        "answer": "diamond chicken",
+        "points": 25
+      },
+      {
+        "answer": "happy wither",
+        "points": 25
+      },
+      {
+        "answer": "Harlequin Rabbit",
+        "points": 25
+      },
+      {
+        "answer": "kraken",
+        "points": 25
+      },
+      {
+        "answer": "love golem",
+        "points": 25
+      },
+      {
+        "answer": "love wither",
+        "points": 25
+      },
+      {
+        "answer": "moon cow",
+        "points": 25
+      },
+      {
+        "answer": "Orca",
+        "points": 25
+      },
+      {
+        "answer": "Ostrich",
+        "points": 25
+      },
+      {
+        "answer": "Pigman Bodyguard",
+        "points": 25
+      },
+      {
+        "answer": "pink wither",
+        "points": 25
+      },
+      {
+        "answer": "redstone bug",
+        "points": 25
+      },
+      {
+        "answer": "Reindeer",
+        "points": 25
+      },
+      {
+        "answer": "River Dolphin",
+        "points": 25
+      },
+      {
+        "answer": "Sea Lion",
+        "points": 25
+      },
+      {
+        "answer": "Seal",
+        "points": 25
+      },
+      {
+        "answer": "Shade",
+        "points": 25
+      },
+      {
+        "answer": "Sloth",
+        "points": 25
+      },
+      {
+        "answer": "Snail",
+        "points": 25
+      },
+      {
+        "answer": "Snub-nosed Monkey",
+        "points": 25
+      },
+      {
+        "answer": "Termite",
+        "points": 25
+      },
+      {
+        "answer": "Troll",
+        "points": 25
+      },
+      {
+        "answer": "Vulture",
+        "points": 25
+      },
+      {
+        "answer": "White-lipped Deer",
+        "points": 25
+      },
+      {
+        "answer": "Baby Camel Husk",
+        "points": 24
+      },
+      {
+        "answer": "Green Axolotl",
+        "points": 24
+      },
+      {
+        "answer": "Goblin",
+        "points": 23
+      },
+      {
+        "answer": "Golden Monkey",
+        "points": 23
+      },
+      {
+        "answer": "Musician Villager",
+        "points": 23
+      },
+      {
+        "answer": "Burning Spider",
+        "points": 22
+      },
+      {
+        "answer": "Whale",
+        "points": 22
+      },
+      {
+        "answer": "Wizard",
+        "points": 22
+      },
+      {
+        "answer": "Elder Guardian Ghost",
+        "points": 21
+      },
+      {
+        "answer": "Alpaca",
+        "points": 20
+      },
+      {
+        "answer": "Builder",
+        "points": 20
+      },
+      {
+        "answer": "Chinese Alligator",
+        "points": 20
+      },
+      {
+        "answer": "Old Villager",
+        "points": 20
+      },
+      {
+        "answer": "The Great Hunger",
+        "points": 20
+      },
+      {
+        "answer": "Firefly",
+        "points": 19
+      },
+      {
+        "answer": "Monster",
+        "points": 19
+      },
+      {
+        "answer": "Wildfire",
+        "points": 19
+      },
+      {
+        "answer": "Killer Bunny",
+        "points": 18
+      },
+      {
+        "answer": "Lava Zombie",
+        "points": 18
+      },
+      {
+        "answer": "Shark",
+        "points": 18
+      },
+      {
+        "answer": "Old Zombie Villager",
+        "points": 17
+      },
+      {
+        "answer": "Rascal",
+        "points": 17
+      },
+      {
+        "answer": "Barnacle",
+        "points": 16
+      },
+      {
+        "answer": "Cobble Creeper",
+        "points": 16
+      },
+      {
+        "answer": "Herobrine",
+        "points": 16
+      },
+      {
+        "answer": "Steve",
+        "points": 14
+      },
+      {
+        "answer": "Human",
+        "points": 14
+      },
+      {
+        "answer": "Glare",
+        "points": 13
+      },
+      {
+        "answer": "Moobloom",
+        "points": 13
+      },
+      {
+        "answer": "Penguin",
+        "points": 13
+      },
+      {
+        "answer": "Rana",
+        "points": 13
+      },
+      {
+        "answer": "Tuff Golem",
+        "points": 13
+      },
+      {
+        "answer": "Beast Boy",
+        "points": 12
+      },
+      {
+        "answer": "Black Steve",
+        "points": 12
+      },
+      {
+        "answer": "Crab",
+        "points": 12
+      },
+      {
+        "answer": "Iceologer",
+        "points": 12
+      },
+      {
+        "answer": "Pigman",
+        "points": 12
+      },
+      {
+        "answer": "Red Dragon",
+        "points": 12
+      },
+      {
+        "answer": "Giant",
+        "points": 9
+      },
+      {
+        "answer": "Illusioner",
+        "points": 9
+      }
+    ]
+  },
+  {
+    "question": "Name something from a real blacksmith's forge that is in Minecraft",
+    "answers": [
+      {
+        "answer": "Iron Pickaxe",
+        "points": 12
+      }
+    ]
+  },
+  {
+    "question": "Name a mob that spawns in a desert",
+    "answers": [
+      {
+        "answer": "Trader Llama",
+        "points": 30
+      },
+      {
+        "answer": "Allay",
+        "points": 25
+      },
+      {
+        "answer": "Chicken",
+        "points": 25
+      },
+      {
+        "answer": "Cow",
+        "points": 25
+      },
+      {
+        "answer": "Evoker",
+        "points": 25
+      },
+      {
+        "answer": "Horse",
+        "points": 25
+      },
+      {
+        "answer": "Pig",
+        "points": 25
+      },
+      {
+        "answer": "Ravager",
+        "points": 25
+      },
+      {
+        "answer": "Sheep",
+        "points": 25
+      },
+      {
+        "answer": "Vex",
+        "points": 25
+      },
+      {
+        "answer": "Vindicator",
+        "points": 25
+      },
+      {
+        "answer": "Glow Squid",
+        "points": 21
+      },
+      {
+        "answer": "Pillager",
+        "points": 19
+      },
+      {
+        "answer": "Slime",
+        "points": 19
+      },
+      {
+        "answer": "Zombie Villager",
+        "points": 19
+      },
+      {
+        "answer": "Witch",
+        "points": 18
+      },
+      {
+        "answer": "Bat",
+        "points": 16
+      },
+      {
+        "answer": "Cat",
+        "points": 16
+      },
+      {
+        "answer": "Iron Golem",
+        "points": 16
+      },
+      {
+        "answer": "Wandering Trader",
+        "points": 16
+      },
+      {
+        "answer": "Creeper",
+        "points": 15
+      },
+      {
+        "answer": "Enderman",
+        "points": 15
+      },
+      {
+        "answer": "Spider",
+        "points": 15
+      },
+      {
+        "answer": "Phantom",
+        "points": 14
+      },
+      {
+        "answer": "Skeleton",
+        "points": 14
+      },
+      {
+        "answer": "Zombie",
+        "points": 14
+      },
+      {
+        "answer": "Villager",
+        "points": 13
+      },
+      {
+        "answer": "Camel Husk",
+        "points": 11
+      },
+      {
+        "answer": "Parched",
+        "points": 11
+      },
+      {
+        "answer": "Camel",
+        "points": 9
+      },
+      {
+        "answer": "Husk",
+        "points": 8
+      },
+      {
+        "answer": "Rabbit",
+        "points": 8
+      }
+    ]
+  },
+  {
+    "question": "Name a block you can see through",
+    "answers": [
+      {
+        "answer": "Hardened Magenta Stained Glass",
+        "points": 30
+      },
+      {
+        "answer": "Acacia Fence Gate",
+        "points": 25
+      },
+      {
+        "answer": "Brittle Ice",
+        "points": 25
+      },
+      {
+        "answer": "Bubble Column",
+        "points": 25
+      },
+      {
+        "answer": "Copper Chain",
+        "points": 25
+      },
+      {
+        "answer": "Copper Trapdoor",
+        "points": 25
+      },
+      {
+        "answer": "Exposed Copper Bars",
+        "points": 25
+      },
+      {
+        "answer": "Exposed Copper Chain",
+        "points": 25
+      },
+      {
+        "answer": "Exposed Copper Grate",
+        "points": 25
+      },
+      {
+        "answer": "Flowering Azalea Leaves",
+        "points": 25
+      },
+      {
+        "answer": "Glow Lichen",
+        "points": 25
+      },
+      {
+        "answer": "Hardened Black Stained Glass",
+        "points": 25
+      },
+      {
+        "answer": "Hardened Black Stained Glass Pane",
+        "points": 25
+      },
+      {
+        "answer": "Hardened Blue Stained Glass",
+        "points": 25
+      },
+      {
+        "answer": "Hardened Blue Stained Glass Pane",
+        "points": 25
+      },
+      {
+        "answer": "Hardened Brown Stained Glass",
+        "points": 25
+      },
+      {
+        "answer": "Hardened Brown Stained Glass Pane",
+        "points": 25
+      },
+      {
+        "answer": "Hardened Cyan Stained Glass",
+        "points": 25
+      },
+      {
+        "answer": "Hardened Cyan Stained Glass Pane",
+        "points": 25
+      },
+      {
+        "answer": "Hardened Glass",
+        "points": 25
+      },
+      {
+        "answer": "Hardened Glass Pane",
+        "points": 25
+      },
+      {
+        "answer": "Hardened Gray Stained Glass",
+        "points": 25
+      },
+      {
+        "answer": "Hardened Gray Stained Glass Pane",
+        "points": 25
+      },
+      {
+        "answer": "Hardened Green Stained Glass",
+        "points": 25
+      },
+      {
+        "answer": "Hardened Green Stained Glass Pane",
+        "points": 25
+      },
+      {
+        "answer": "Hardened Light Blue Stained Glass",
+        "points": 25
+      },
+      {
+        "answer": "Hardened Light Blue Stained Glass Pane",
+        "points": 25
+      },
+      {
+        "answer": "Hardened Light Gray Stained Glass",
+        "points": 25
+      },
+      {
+        "answer": "Hardened Light Gray Stained Glass Pane",
+        "points": 25
+      },
+      {
+        "answer": "Hardened Lime Stained Glass",
+        "points": 25
+      },
+      {
+        "answer": "Hardened Lime Stained Glass Pane",
+        "points": 25
+      },
+      {
+        "answer": "Hardened Magenta Stained Glass Pane",
+        "points": 25
+      },
+      {
+        "answer": "Hardened Orange Stained Glass",
+        "points": 25
+      },
+      {
+        "answer": "Hardened Orange Stained Glass Pane",
+        "points": 25
+      },
+      {
+        "answer": "Hardened Pink Stained Glass",
+        "points": 25
+      },
+      {
+        "answer": "Hardened Pink Stained Glass Pane",
+        "points": 25
+      },
+      {
+        "answer": "Hardened Purple Stained Glass",
+        "points": 25
+      },
+      {
+        "answer": "Hardened Purple Stained Glass Pane",
+        "points": 25
+      },
+      {
+        "answer": "Hardened Red Stained Glass",
+        "points": 25
+      },
+      {
+        "answer": "Hardened Red Stained Glass Pane",
+        "points": 25
+      },
+      {
+        "answer": "Hardened White Stained Glass",
+        "points": 25
+      },
+      {
+        "answer": "Hardened White Stained Glass Pane",
+        "points": 25
+      },
+      {
+        "answer": "Hardened Yellow Stained Glass",
+        "points": 25
+      },
+      {
+        "answer": "Hardened Yellow Stained Glass Pane",
+        "points": 25
+      },
+      {
+        "answer": "Iron Door",
+        "points": 25
+      },
+      {
+        "answer": "Iron Trapdoor",
+        "points": 25
+      },
+      {
+        "answer": "Mangrove Roots",
+        "points": 25
+      },
+      {
+        "answer": "Nether Brick Fence",
+        "points": 25
+      },
+      {
+        "answer": "Oak Fence Gate",
+        "points": 25
+      },
+      {
+        "answer": "Oak Trapdoor",
+        "points": 25
+      },
+      {
+        "answer": "Oxidized Copper Bars",
+        "points": 25
+      },
+      {
+        "answer": "Oxidized Copper Chain",
+        "points": 25
+      },
+      {
+        "answer": "Oxidized Copper Grate",
+        "points": 25
+      },
+      {
+        "answer": "Potato Leaves",
+        "points": 25
+      },
+      {
+        "answer": "Powder Snow",
+        "points": 25
+      },
+      {
+        "answer": "Sky",
+        "points": 25
+      },
+      {
+        "answer": "Spruce Fence Gate",
+        "points": 25
+      },
+      {
+        "answer": "Trial Spawner",
+        "points": 25
+      },
+      {
+        "answer": "Twisting Vines",
+        "points": 25
+      },
+      {
+        "answer": "Vault",
+        "points": 25
+      },
+      {
+        "answer": "Vines",
+        "points": 25
+      },
+      {
+        "answer": "Waxed Copper Bars",
+        "points": 25
+      },
+      {
+        "answer": "Waxed Copper Chain",
+        "points": 25
+      },
+      {
+        "answer": "Waxed Exposed Copper Bars",
+        "points": 25
+      },
+      {
+        "answer": "Waxed Exposed Copper Chain",
+        "points": 25
+      },
+      {
+        "answer": "Waxed Exposed Copper Grate",
+        "points": 25
+      },
+      {
+        "answer": "Waxed Oxidized Copper Bars",
+        "points": 25
+      },
+      {
+        "answer": "Waxed Oxidized Copper Chain",
+        "points": 25
+      },
+      {
+        "answer": "Waxed Oxidized Copper Grate",
+        "points": 25
+      },
+      {
+        "answer": "Waxed Weathered Copper Bars",
+        "points": 25
+      },
+      {
+        "answer": "Waxed Weathered Copper Chain",
+        "points": 25
+      },
+      {
+        "answer": "Waxed Weathered Copper Grate",
+        "points": 25
+      },
+      {
+        "answer": "Weathered Copper Bars",
+        "points": 25
+      },
+      {
+        "answer": "Weathered Copper Chain",
+        "points": 25
+      },
+      {
+        "answer": "Weathered Copper Grate",
+        "points": 25
+      },
+      {
+        "answer": "Weeping Vines",
+        "points": 25
+      },
+      {
+        "answer": "Yellow Poplar Leaves",
+        "points": 25
+      },
+      {
+        "answer": "Monster Spawner",
+        "points": 24
+      },
+      {
+        "answer": "Waxed Copper Grate",
+        "points": 24
+      },
+      {
+        "answer": "Acacia Fence",
+        "points": 23
+      },
+      {
+        "answer": "Azalea Leaves",
+        "points": 23
+      },
+      {
+        "answer": "Bamboo Fence",
+        "points": 23
+      },
+      {
+        "answer": "Beacon",
+        "points": 23
+      },
+      {
+        "answer": "Cherry Fence",
+        "points": 23
+      },
+      {
+        "answer": "Crimson Fence",
+        "points": 23
+      },
+      {
+        "answer": "Dark Oak Fence",
+        "points": 23
+      },
+      {
+        "answer": "Jungle Fence",
+        "points": 23
+      },
+      {
+        "answer": "Ladder",
+        "points": 23
+      },
+      {
+        "answer": "Mangrove Fence",
+        "points": 23
+      },
+      {
+        "answer": "Nether Portal",
+        "points": 23
+      },
+      {
+        "answer": "Pale Oak Fence",
+        "points": 23
+      },
+      {
+        "answer": "Red Poplar Leaves",
+        "points": 23
+      },
+      {
+        "answer": "Warped Fence",
+        "points": 23
+      },
+      {
+        "answer": "Oak Door",
+        "points": 22
+      },
+      {
+        "answer": "Orange Poplar Leaves",
+        "points": 22
+      },
+      {
+        "answer": "Scaffolding",
+        "points": 22
+      },
+      {
+        "answer": "Spruce Fence",
+        "points": 22
+      },
+      {
+        "answer": "Structure Void",
+        "points": 22
+      },
+      {
+        "answer": "Iron Chain",
+        "points": 21
+      },
+      {
+        "answer": "Light",
+        "points": 21
+      },
+      {
+        "answer": "Blue Ice",
+        "points": 19
+      },
+      {
+        "answer": "Frosted Ice",
+        "points": 19
+      },
+      {
+        "answer": "Cobweb",
+        "points": 18
+      },
+      {
+        "answer": "Barrier",
+        "points": 17
+      },
+      {
+        "answer": "Copper Bars",
+        "points": 17
+      },
+      {
+        "answer": "Copper Grate",
+        "points": 16
+      },
+      {
+        "answer": "Water",
+        "points": 15
+      },
+      {
+        "answer": "Slime Block",
+        "points": 14
+      },
+      {
+        "answer": "Honey Block",
+        "points": 14
+      },
+      {
+        "answer": "Iron Bars",
+        "points": 13
+      },
+      {
+        "answer": "Leaves",
+        "points": 12
+      },
+      {
+        "answer": "Stained Glass Pane",
+        "points": 12
+      },
+      {
+        "answer": "Tinted Glass",
+        "points": 12
+      },
+      {
+        "answer": "Ice",
+        "points": 11
+      },
+      {
+        "answer": "Glass Pane",
+        "points": 10
+      },
+      {
+        "answer": "Stained Glass",
+        "points": 10
+      },
+      {
+        "answer": "Glass",
+        "points": 7
+      }
+    ]
+  },
+  {
+    "question": "Name a block or item that starts with A",
+    "answers": [
+      {
+        "answer": "Acacia Hanging Sign",
+        "points": 30
+      },
+      {
+        "answer": "Aaron Cherof - Precipice",
+        "points": 25
+      },
+      {
+        "answer": "Aaron Cherof - Relic",
+        "points": 25
+      },
+      {
+        "answer": "Abandoned Camp Map",
+        "points": 25
+      },
+      {
+        "answer": "Acacia Leaves",
+        "points": 25
+      },
+      {
+        "answer": "Actinium",
+        "points": 25
+      },
+      {
+        "answer": "Agent Spawn Egg",
+        "points": 25
+      },
+      {
+        "answer": "Allay Spawn Egg",
+        "points": 25
+      },
+      {
+        "answer": "Allow",
+        "points": 25
+      },
+      {
+        "answer": "Aluminum",
+        "points": 25
+      },
+      {
+        "answer": "Aluminum Oxide",
+        "points": 25
+      },
+      {
+        "answer": "Americium",
+        "points": 25
+      },
+      {
+        "answer": "Ammonia",
+        "points": 25
+      },
+      {
+        "answer": "Amos Roddy - Tears",
+        "points": 25
+      },
+      {
+        "answer": "Antidote",
+        "points": 25
+      },
+      {
+        "answer": "Antimony",
+        "points": 25
+      },
+      {
+        "answer": "Archer Pottery Sherd",
+        "points": 25
+      },
+      {
+        "answer": "Argon",
+        "points": 25
+      },
+      {
+        "answer": "Armadillo Spawn Egg",
+        "points": 25
+      },
+      {
+        "answer": "Armor Trim Smithing Template",
+        "points": 25
+      },
+      {
+        "answer": "Arms Up Pottery Sherd",
+        "points": 25
+      },
+      {
+        "answer": "Arrow of Decay",
+        "points": 25
+      },
+      {
+        "answer": "Arrow of Fire Resistance",
+        "points": 25
+      },
+      {
+        "answer": "Arrow of Freezing",
+        "points": 25
+      },
+      {
+        "answer": "Arrow of Harming",
+        "points": 25
+      },
+      {
+        "answer": "Arrow of Healing",
+        "points": 25
+      },
+      {
+        "answer": "Arrow of Infestation",
+        "points": 25
+      },
+      {
+        "answer": "Arrow of Invisibility",
+        "points": 25
+      },
+      {
+        "answer": "Arrow of Leaping",
+        "points": 25
+      },
+      {
+        "answer": "Arrow of Luck",
+        "points": 25
+      },
+      {
+        "answer": "Arrow of Night Vision",
+        "points": 25
+      },
+      {
+        "answer": "Arrow of Oozing",
+        "points": 25
+      },
+      {
+        "answer": "Arrow of Poison",
+        "points": 25
+      },
+      {
+        "answer": "Arrow of Regeneration",
+        "points": 25
+      },
+      {
+        "answer": "Arrow of Slow Falling",
+        "points": 25
+      },
+      {
+        "answer": "Arrow of Slowness",
+        "points": 25
+      },
+      {
+        "answer": "Arrow of Splashing",
+        "points": 25
+      },
+      {
+        "answer": "Arrow of Strength",
+        "points": 25
+      },
+      {
+        "answer": "Arrow of Swiftness",
+        "points": 25
+      },
+      {
+        "answer": "Arrow of the Turtle Master",
+        "points": 25
+      },
+      {
+        "answer": "Arrow of Water Breathing",
+        "points": 25
+      },
+      {
+        "answer": "Arrow of Weakness",
+        "points": 25
+      },
+      {
+        "answer": "Arrow of Weaving",
+        "points": 25
+      },
+      {
+        "answer": "Arrow of Wind Charging",
+        "points": 25
+      },
+      {
+        "answer": "Arsenic",
+        "points": 25
+      },
+      {
+        "answer": "Astatine",
+        "points": 25
+      },
+      {
+        "answer": "Awkward Lingering Potion",
+        "points": 25
+      },
+      {
+        "answer": "Awkward Splash Potion",
+        "points": 25
+      },
+      {
+        "answer": "Amber Gem",
+        "points": 24
+      },
+      {
+        "answer": "Axolotl Spawn Egg",
+        "points": 24
+      },
+      {
+        "answer": "Acacia Door",
+        "points": 23
+      },
+      {
+        "answer": "Admire Goat Horn",
+        "points": 23
+      },
+      {
+        "answer": "Acacia Planks",
+        "points": 21
+      },
+      {
+        "answer": "Amethyst Block",
+        "points": 20
+      },
+      {
+        "answer": "Acacia Boat with Chest",
+        "points": 19
+      },
+      {
+        "answer": "Acacia Fence",
+        "points": 19
+      },
+      {
+        "answer": "Acacia Sign",
+        "points": 19
+      },
+      {
+        "answer": "Angler Pottery Sherd",
+        "points": 19
+      },
+      {
+        "answer": "Awkward Potion",
+        "points": 19
+      },
+      {
+        "answer": "Acacia Log",
+        "points": 18
+      },
+      {
+        "answer": "Acacia Sapling",
+        "points": 18
+      },
+      {
+        "answer": "Ancient Debris",
+        "points": 18
+      },
+      {
+        "answer": "Acacia Button",
+        "points": 17
+      },
+      {
+        "answer": "Acacia Pressure Plate",
+        "points": 17
+      },
+      {
+        "answer": "Acacia Slab",
+        "points": 17
+      },
+      {
+        "answer": "Acacia Stairs",
+        "points": 17
+      },
+      {
+        "answer": "Azure Bluet",
+        "points": 17
+      },
+      {
+        "answer": "Acacia Shelf",
+        "points": 16
+      },
+      {
+        "answer": "Activator Rail",
+        "points": 16
+      },
+      {
+        "answer": "Andesite Slab",
+        "points": 16
+      },
+      {
+        "answer": "Azalea",
+        "points": 16
+      },
+      {
+        "answer": "Acacia Boat",
+        "points": 15
+      },
+      {
+        "answer": "Acacia Fence Gate",
+        "points": 15
+      },
+      {
+        "answer": "Acacia Trapdoor",
+        "points": 15
+      },
+      {
+        "answer": "Amethyst Cluster",
+        "points": 15
+      },
+      {
+        "answer": "Allium",
+        "points": 14
+      },
+      {
+        "answer": "Andesite Wall",
+        "points": 13
+      },
+      {
+        "answer": "Arrow",
+        "points": 13
+      },
+      {
+        "answer": "Azalea Leaves",
+        "points": 13
+      },
+      {
+        "answer": "Amethyst Shard",
+        "points": 12
+      },
+      {
+        "answer": "Anvil",
+        "points": 12
+      },
+      {
+        "answer": "Apple",
+        "points": 11
+      },
+      {
+        "answer": "Andesite Stairs",
+        "points": 11
+      },
+      {
+        "answer": "Armadillo Scute",
+        "points": 11
+      },
+      {
+        "answer": "Armor Stand",
+        "points": 11
+      },
+      {
+        "answer": "Andesite",
+        "points": 8
+      }
+    ]
+  },
+  {
+    "question": "Name something an ominous vault can give you",
+    "answers": [
+      {
+        "answer": "Emerald",
+        "points": 11
+      }
+    ]
+  },
+  {
+    "question": "Name something with Sand in its name",
+    "answers": [
+      {
+        "answer": "Smooth Red Sandstone Stairs",
+        "points": 30
+      },
+      {
+        "answer": "Smooth Red Sandstone Slab",
+        "points": 25
+      },
+      {
+        "answer": "Cut Red Sandstone Slab",
+        "points": 23
+      },
+      {
+        "answer": "Smooth Red Sandstone",
+        "points": 23
+      },
+      {
+        "answer": "Smooth Sandstone Slab",
+        "points": 23
+      },
+      {
+        "answer": "Smooth Sandstone Stairs",
+        "points": 23
+      },
+      {
+        "answer": "Cut Red Sandstone",
+        "points": 21
+      },
+      {
+        "answer": "Cut Sandstone Slab",
+        "points": 21
+      },
+      {
+        "answer": "Red Sandstone Wall",
+        "points": 21
+      },
+      {
+        "answer": "Chiseled Red Sandstone",
+        "points": 17
+      },
+      {
+        "answer": "Red Sandstone Slab",
+        "points": 16
+      },
+      {
+        "answer": "Red Sandstone Stairs",
+        "points": 16
+      },
+      {
+        "answer": "Sandstone Wall",
+        "points": 16
+      },
+      {
+        "answer": "Smooth Sandstone",
+        "points": 15
+      },
+      {
+        "answer": "Soul Sand Valley",
+        "points": 15
+      },
+      {
+        "answer": "Cut Sandstone",
+        "points": 14
+      },
+      {
+        "answer": "Chiseled Sandstone",
+        "points": 13
+      },
+      {
+        "answer": "Sandstone Slab",
+        "points": 13
+      },
+      {
+        "answer": "Sandstone Stairs",
+        "points": 13
+      },
+      {
+        "answer": "Suspicious Sand",
+        "points": 12
+      },
+      {
+        "answer": "Red Sandstone",
+        "points": 11
+      },
+      {
+        "answer": "Soul Sand",
+        "points": 11
+      },
+      {
+        "answer": "Red Sand",
+        "points": 10
+      },
+      {
+        "answer": "Sand",
+        "points": 8
+      },
+      {
+        "answer": "Sandstone",
+        "points": 8
+      }
+    ]
+  },
+  {
+    "question": "Name a mob that can't walk",
+    "answers": [
+      {
+        "answer": "Bat",
+        "points": 13
+      }
+    ]
+  },
+  {
+    "question": "Name a type of slab",
+    "answers": [
+      {
+        "answer": "Deepslate Tile Slab",
+        "points": 30
+      },
+      {
+        "answer": "Baked Potato Brick Slab",
+        "points": 25
+      },
+      {
+        "answer": "Black Concrete Slab",
+        "points": 25
+      },
+      {
+        "answer": "Brown Concrete Slab",
+        "points": 25
+      },
+      {
+        "answer": "Calcite Slab",
+        "points": 25
+      },
+      {
+        "answer": "Charred Baked Potato Brick Slab",
+        "points": 25
+      },
+      {
+        "answer": "Cinnabar Brick Slab",
+        "points": 25
+      },
+      {
+        "answer": "Cut Red Sandstone Slab",
+        "points": 25
+      },
+      {
+        "answer": "Cut Sandstone Slab",
+        "points": 25
+      },
+      {
+        "answer": "Cyan Concrete Slab",
+        "points": 25
+      },
+      {
+        "answer": "Etho Slab",
+        "points": 25
+      },
+      {
+        "answer": "Expired Baked Potato Brick Slab",
+        "points": 25
+      },
+      {
+        "answer": "Exposed Cut Copper Slab",
+        "points": 25
+      },
+      {
+        "answer": "Gray Concrete Slab",
+        "points": 25
+      },
+      {
+        "answer": "Green Concrete Slab",
+        "points": 25
+      },
+      {
+        "answer": "Light Blue Concrete Slab",
+        "points": 25
+      },
+      {
+        "answer": "Light Gray Concrete Slab",
+        "points": 25
+      },
+      {
+        "answer": "Lime Concrete Slab",
+        "points": 25
+      },
+      {
+        "answer": "Magenta Concrete Slab",
+        "points": 25
+      },
+      {
+        "answer": "Mossy Stone Brick Slab",
+        "points": 25
+      },
+      {
+        "answer": "Packed Ice Brick Slab",
+        "points": 25
+      },
+      {
+        "answer": "Pink Concrete Slab",
+        "points": 25
+      },
+      {
+        "answer": "Polished Calcite Brick Slab",
+        "points": 25
+      },
+      {
+        "answer": "Polished Calcite Slab",
+        "points": 25
+      },
+      {
+        "answer": "Polished Sulfur Slab",
+        "points": 25
+      },
+      {
+        "answer": "Polished Tuff Slab",
+        "points": 25
+      },
+      {
+        "answer": "Potato Slab",
+        "points": 25
+      },
+      {
+        "answer": "Potone Slab",
+        "points": 25
+      },
+      {
+        "answer": "Prismarine Brick Slab",
+        "points": 25
+      },
+      {
+        "answer": "Purple Concrete Slab",
+        "points": 25
+      },
+      {
+        "answer": "Smooth Red Sandstone Slab",
+        "points": 25
+      },
+      {
+        "answer": "Smooth Sandstone Slab",
+        "points": 25
+      },
+      {
+        "answer": "Snow Brick Slab",
+        "points": 25
+      },
+      {
+        "answer": "Sulfur Brick Slab",
+        "points": 25
+      },
+      {
+        "answer": "Taterstone Slab",
+        "points": 25
+      },
+      {
+        "answer": "Yellow Concrete Slab",
+        "points": 25
+      },
+      {
+        "answer": "Brown Wool Slab",
+        "points": 24
+      },
+      {
+        "answer": "Cobbled Deepslate Slab",
+        "points": 24
+      },
+      {
+        "answer": "Dark Prismarine Slab",
+        "points": 24
+      },
+      {
+        "answer": "Light Blue Wool Slab",
+        "points": 24
+      },
+      {
+        "answer": "Mud Brick Slab",
+        "points": 24
+      },
+      {
+        "answer": "Orange Concrete Slab",
+        "points": 24
+      },
+      {
+        "answer": "Polished Cinnabar Slab",
+        "points": 24
+      },
+      {
+        "answer": "Polished Diorite Slab",
+        "points": 24
+      },
+      {
+        "answer": "Polished Granite Slab",
+        "points": 24
+      },
+      {
+        "answer": "Smooth Quartz Slab",
+        "points": 24
+      },
+      {
+        "answer": "Tuff Brick Slab",
+        "points": 24
+      },
+      {
+        "answer": "Waxed Exposed Cut Copper Slab",
+        "points": 24
+      },
+      {
+        "answer": "White Concrete Slab",
+        "points": 24
+      },
+      {
+        "answer": "Bamboo Mosaic Slab",
+        "points": 23
+      },
+      {
+        "answer": "Cinnabar Slab",
+        "points": 23
+      },
+      {
+        "answer": "Gray Wool Slab",
+        "points": 23
+      },
+      {
+        "answer": "Light Gray Wool Slab",
+        "points": 23
+      },
+      {
+        "answer": "Lime Wool Slab",
+        "points": 23
+      },
+      {
+        "answer": "Polished Blackstone Brick Slab",
+        "points": 23
+      },
+      {
+        "answer": "Resin Brick Slab",
+        "points": 23
+      },
+      {
+        "answer": "Sulfur Slab",
+        "points": 23
+      },
+      {
+        "answer": "Tuff Slab",
+        "points": 23
+      },
+      {
+        "answer": "Waxed Weathered Cut Copper Slab",
+        "points": 23
+      },
+      {
+        "answer": "Weathered Cut Copper Slab",
+        "points": 23
+      },
+      {
+        "answer": "Bamboo Slab",
+        "points": 22
+      },
+      {
+        "answer": "Cyan Wool Slab",
+        "points": 22
+      },
+      {
+        "answer": "End Stone Brick Slab",
+        "points": 22
+      },
+      {
+        "answer": "Mossy Cobblestone Slab",
+        "points": 22
+      },
+      {
+        "answer": "Orange Wool Slab",
+        "points": 22
+      },
+      {
+        "answer": "Oxidized Cut Copper Slab",
+        "points": 22
+      },
+      {
+        "answer": "Polished Andesite Slab",
+        "points": 22
+      },
+      {
+        "answer": "Polished Deepslate Slab",
+        "points": 22
+      },
+      {
+        "answer": "Purple Wool Slab",
+        "points": 22
+      },
+      {
+        "answer": "Red Concrete Slab",
+        "points": 22
+      },
+      {
+        "answer": "Red Sandstone Slab",
+        "points": 22
+      },
+      {
+        "answer": "Waxed Oxidized Cut Copper Slab",
+        "points": 22
+      },
+      {
+        "answer": "Yellow Wool Slab",
+        "points": 22
+      },
+      {
+        "answer": "Black Wool Slab",
+        "points": 21
+      },
+      {
+        "answer": "Green Wool Slab",
+        "points": 21
+      },
+      {
+        "answer": "Magenta Wool Slab",
+        "points": 21
+      },
+      {
+        "answer": "Pink Wool Slab",
+        "points": 21
+      },
+      {
+        "answer": "Red Nether Brick Slab",
+        "points": 21
+      },
+      {
+        "answer": "Blue Concrete Slab",
+        "points": 20
+      },
+      {
+        "answer": "Blue Wool Slab",
+        "points": 20
+      },
+      {
+        "answer": "Crimson Slab",
+        "points": 20
+      },
+      {
+        "answer": "Mangrove Slab",
+        "points": 20
+      },
+      {
+        "answer": "Warped Slab",
+        "points": 20
+      },
+      {
+        "answer": "Polished Blackstone Slab",
+        "points": 19
+      },
+      {
+        "answer": "Acacia Slab",
+        "points": 18
+      },
+      {
+        "answer": "Cherry Slab",
+        "points": 18
+      },
+      {
+        "answer": "Poplar Slab",
+        "points": 18
+      },
+      {
+        "answer": "Andesite Slab",
+        "points": 17
+      },
+      {
+        "answer": "Birch Slab",
+        "points": 17
+      },
+      {
+        "answer": "Deepslate Brick Slab",
+        "points": 17
+      },
+      {
+        "answer": "Diorite Slab",
+        "points": 17
+      },
+      {
+        "answer": "Granite Slab",
+        "points": 17
+      },
+      {
+        "answer": "Prismarine Slab",
+        "points": 17
+      },
+      {
+        "answer": "Spruce Slab",
+        "points": 17
+      },
+      {
+        "answer": "Blackstone Slab",
+        "points": 16
+      },
+      {
+        "answer": "Cut Copper Slab",
+        "points": 16
+      },
+      {
+        "answer": "Dark Oak Slab",
+        "points": 16
+      },
+      {
+        "answer": "Pale Oak Slab",
+        "points": 16
+      },
+      {
+        "answer": "Purpur Slab",
+        "points": 16
+      },
+      {
+        "answer": "White Wool Slab",
+        "points": 15
+      },
+      {
+        "answer": "Stone Brick Slab",
+        "points": 14
+      },
+      {
+        "answer": "Nether Brick Slab",
+        "points": 14
+      },
+      {
+        "answer": "Petrified Oak Slab",
+        "points": 14
+      },
+      {
+        "answer": "Quartz Slab",
+        "points": 14
+      },
+      {
+        "answer": "Jungle Slab",
+        "points": 13
+      },
+      {
+        "answer": "Red Wool Slab",
+        "points": 13
+      },
+      {
+        "answer": "Sandstone Slab",
+        "points": 13
+      },
+      {
+        "answer": "Smooth Stone Slab",
+        "points": 13
+      },
+      {
+        "answer": "Waxed Cut Copper Slab",
+        "points": 13
+      },
+      {
+        "answer": "Brick Slab",
+        "points": 11
+      },
+      {
+        "answer": "Cobblestone Slab",
+        "points": 11
+      },
+      {
+        "answer": "Stone Slab",
+        "points": 10
+      },
+      {
+        "answer": "Oak Slab",
+        "points": 9
+      }
+    ]
+  },
+  {
+    "question": "Name a furnace fuel not made of wood or coal (like a lava bucket)",
+    "answers": [
+      {
+        "answer": "Yellow Cushion",
+        "points": 30
+      },
+      {
+        "answer": "Black Cushion",
+        "points": 25
+      },
+      {
+        "answer": "Black Wool",
+        "points": 25
+      },
+      {
+        "answer": "Black Wool Slab",
+        "points": 25
+      },
+      {
+        "answer": "Black Wool Stairs",
+        "points": 25
+      },
+      {
+        "answer": "Blue Cushion",
+        "points": 25
+      },
+      {
+        "answer": "Blue Wool",
+        "points": 25
+      },
+      {
+        "answer": "Blue Wool Slab",
+        "points": 25
+      },
+      {
+        "answer": "Blue Wool Stairs",
+        "points": 25
+      },
+      {
+        "answer": "Brown Cushion",
+        "points": 25
+      },
+      {
+        "answer": "Brown Wool",
+        "points": 25
+      },
+      {
+        "answer": "Brown Wool Slab",
+        "points": 25
+      },
+      {
+        "answer": "Brown Wool Stairs",
+        "points": 25
+      },
+      {
+        "answer": "Cyan Cushion",
+        "points": 25
+      },
+      {
+        "answer": "Cyan Wool",
+        "points": 25
+      },
+      {
+        "answer": "Cyan Wool Slab",
+        "points": 25
+      },
+      {
+        "answer": "Cyan Wool Stairs",
+        "points": 25
+      },
+      {
+        "answer": "Gray Cushion",
+        "points": 25
+      },
+      {
+        "answer": "Gray Wool",
+        "points": 25
+      },
+      {
+        "answer": "Gray Wool Slab",
+        "points": 25
+      },
+      {
+        "answer": "Gray Wool Stairs",
+        "points": 25
+      },
+      {
+        "answer": "Green Cushion",
+        "points": 25
+      },
+      {
+        "answer": "Green Wool",
+        "points": 25
+      },
+      {
+        "answer": "Green Wool Slab",
+        "points": 25
+      },
+      {
+        "answer": "Green Wool Stairs",
+        "points": 25
+      },
+      {
+        "answer": "Light Blue Cushion",
+        "points": 25
+      },
+      {
+        "answer": "Light Blue Wool",
+        "points": 25
+      },
+      {
+        "answer": "Light Blue Wool Slab",
+        "points": 25
+      },
+      {
+        "answer": "Light Blue Wool Stairs",
+        "points": 25
+      },
+      {
+        "answer": "Light Gray Cushion",
+        "points": 25
+      },
+      {
+        "answer": "Light Gray Wool",
+        "points": 25
+      },
+      {
+        "answer": "Light Gray Wool Slab",
+        "points": 25
+      },
+      {
+        "answer": "Light Gray Wool Stairs",
+        "points": 25
+      },
+      {
+        "answer": "Lime Cushion",
+        "points": 25
+      },
+      {
+        "answer": "Lime Wool",
+        "points": 25
+      },
+      {
+        "answer": "Lime Wool Slab",
+        "points": 25
+      },
+      {
+        "answer": "Lime Wool Stairs",
+        "points": 25
+      },
+      {
+        "answer": "Magenta Cushion",
+        "points": 25
+      },
+      {
+        "answer": "Magenta Wool",
+        "points": 25
+      },
+      {
+        "answer": "Magenta Wool Slab",
+        "points": 25
+      },
+      {
+        "answer": "Orange Cushion",
+        "points": 25
+      },
+      {
+        "answer": "Orange Wool",
+        "points": 25
+      },
+      {
+        "answer": "Orange Wool Slab",
+        "points": 25
+      },
+      {
+        "answer": "Orange Wool Stairs",
+        "points": 25
+      },
+      {
+        "answer": "Pink Cushion",
+        "points": 25
+      },
+      {
+        "answer": "Pink Wool Slab",
+        "points": 25
+      },
+      {
+        "answer": "Pink Wool Stairs",
+        "points": 25
+      },
+      {
+        "answer": "Purple Cushion",
+        "points": 25
+      },
+      {
+        "answer": "Purple Wool",
+        "points": 25
+      },
+      {
+        "answer": "Purple Wool Slab",
+        "points": 25
+      },
+      {
+        "answer": "Purple Wool Stairs",
+        "points": 25
+      },
+      {
+        "answer": "Red Cushion",
+        "points": 25
+      },
+      {
+        "answer": "Red Wool",
+        "points": 25
+      },
+      {
+        "answer": "Red Wool Slab",
+        "points": 25
+      },
+      {
+        "answer": "Red Wool Stairs",
+        "points": 25
+      },
+      {
+        "answer": "Tall Dry Grass",
+        "points": 25
+      },
+      {
+        "answer": "Yellow Wool",
+        "points": 25
+      },
+      {
+        "answer": "Yellow Wool Slab",
+        "points": 25
+      },
+      {
+        "answer": "Yellow Wool Stairs",
+        "points": 25
+      },
+      {
+        "answer": "Black Carpet",
+        "points": 24
+      },
+      {
+        "answer": "Magenta Wool Stairs",
+        "points": 24
+      },
+      {
+        "answer": "Pink Wool",
+        "points": 24
+      },
+      {
+        "answer": "Gray Carpet",
+        "points": 23
+      },
+      {
+        "answer": "Orange Carpet",
+        "points": 23
+      },
+      {
+        "answer": "Yellow Carpet",
+        "points": 23
+      },
+      {
+        "answer": "Blue Carpet",
+        "points": 22
+      },
+      {
+        "answer": "Brown Carpet",
+        "points": 22
+      },
+      {
+        "answer": "Light Blue Carpet",
+        "points": 22
+      },
+      {
+        "answer": "Light Gray Carpet",
+        "points": 22
+      },
+      {
+        "answer": "Mangrove Roots",
+        "points": 22
+      },
+      {
+        "answer": "White Cushion",
+        "points": 22
+      },
+      {
+        "answer": "Cyan Carpet",
+        "points": 21
+      },
+      {
+        "answer": "Green Carpet",
+        "points": 21
+      },
+      {
+        "answer": "Pink Carpet",
+        "points": 21
+      },
+      {
+        "answer": "Purple Carpet",
+        "points": 21
+      },
+      {
+        "answer": "Lime Carpet",
+        "points": 20
+      },
+      {
+        "answer": "Red Carpet",
+        "points": 20
+      },
+      {
+        "answer": "Short Dry Grass",
+        "points": 20
+      },
+      {
+        "answer": "Magenta Carpet",
+        "points": 19
+      },
+      {
+        "answer": "White Wool Stairs",
+        "points": 19
+      },
+      {
+        "answer": "Dead Bush",
+        "points": 18
+      },
+      {
+        "answer": "White Wool Slab",
+        "points": 17
+      },
+      {
+        "answer": "White Wool",
+        "points": 15
+      },
+      {
+        "answer": "White Carpet",
+        "points": 14
+      },
+      {
+        "answer": "Blaze Rod",
+        "points": 10
+      },
+      {
+        "answer": "Leaf Litter",
+        "points": 10
+      },
+      {
+        "answer": "Lava Bucket",
+        "points": 9
+      },
+      {
+        "answer": "Dried Kelp Block",
+        "points": 8
+      }
+    ]
+  },
+  {
+    "question": "Name a block with an animated texture (like lava)",
+    "answers": [
+      {
+        "answer": "Sea Lantern",
+        "points": 30
+      },
+      {
+        "answer": "Beacon",
+        "points": 25
+      },
+      {
+        "answer": "Conduit",
+        "points": 25
+      },
+      {
+        "answer": "Enchanting Table",
+        "points": 25
+      },
+      {
+        "answer": "End Gateway",
+        "points": 25
+      },
+      {
+        "answer": "End Portal",
+        "points": 25
+      },
+      {
+        "answer": "Exposed Copper Lantern",
+        "points": 25
+      },
+      {
+        "answer": "Monster Spawner",
+        "points": 25
+      },
+      {
+        "answer": "Tall Seagrass",
+        "points": 25
+      },
+      {
+        "answer": "Trial Spawner",
+        "points": 25
+      },
+      {
+        "answer": "Vault",
+        "points": 25
+      },
+      {
+        "answer": "Waxed Copper Lantern",
+        "points": 25
+      },
+      {
+        "answer": "Waxed Exposed Copper Lantern",
+        "points": 25
+      },
+      {
+        "answer": "Waxed Oxidized Copper Lantern",
+        "points": 25
+      },
+      {
+        "answer": "Waxed Weathered Copper Lantern",
+        "points": 25
+      },
+      {
+        "answer": "Weathered Copper Lantern",
+        "points": 25
+      },
+      {
+        "answer": "Oxidized Copper Lantern",
+        "points": 24
+      },
+      {
+        "answer": "Chain Command Block",
+        "points": 21
+      },
+      {
+        "answer": "Prismarine Wall",
+        "points": 21
+      },
+      {
+        "answer": "Repeating Command Block",
+        "points": 21
+      },
+      {
+        "answer": "Bubble Column",
+        "points": 20
+      },
+      {
+        "answer": "Seagrass",
+        "points": 20
+      },
+      {
+        "answer": "Smoker",
+        "points": 20
+      },
+      {
+        "answer": "Soul Lantern",
+        "points": 20
+      },
+      {
+        "answer": "Cauldron",
+        "points": 19
+      },
+      {
+        "answer": "Copper Lantern",
+        "points": 19
+      },
+      {
+        "answer": "Crimson Hyphae",
+        "points": 19
+      },
+      {
+        "answer": "Prismarine Slab",
+        "points": 19
+      },
+      {
+        "answer": "Prismarine Stairs",
+        "points": 19
+      },
+      {
+        "answer": "Warped Hyphae",
+        "points": 19
+      },
+      {
+        "answer": "Calibrated Sculk Sensor",
+        "points": 18
+      },
+      {
+        "answer": "Crimson Stem",
+        "points": 18
+      },
+      {
+        "answer": "Firefly Bush",
+        "points": 18
+      },
+      {
+        "answer": "Blast Furnace",
+        "points": 17
+      },
+      {
+        "answer": "Kelp",
+        "points": 17
+      },
+      {
+        "answer": "Sculk Catalyst",
+        "points": 17
+      },
+      {
+        "answer": "Soul Campfire",
+        "points": 17
+      },
+      {
+        "answer": "Soul Fire",
+        "points": 17
+      },
+      {
+        "answer": "Stonecutter",
+        "points": 17
+      },
+      {
+        "answer": "Command Block",
+        "points": 16
+      },
+      {
+        "answer": "Lantern",
+        "points": 16
+      },
+      {
+        "answer": "Sculk Shrieker",
+        "points": 16
+      },
+      {
+        "answer": "Warped Stem",
+        "points": 16
+      },
+      {
+        "answer": "Campfire",
+        "points": 15
+      },
+      {
+        "answer": "Sculk Vein",
+        "points": 15
+      },
+      {
+        "answer": "Respawn Anchor",
+        "points": 14
+      },
+      {
+        "answer": "Sculk Sensor",
+        "points": 14
+      },
+      {
+        "answer": "Fire",
+        "points": 13
+      },
+      {
+        "answer": "Magma Block",
+        "points": 13
+      },
+      {
+        "answer": "Sculk",
+        "points": 13
+      },
+      {
+        "answer": "Water",
+        "points": 12
+      },
+      {
+        "answer": "Lava",
+        "points": 12
+      },
+      {
+        "answer": "Nether Portal",
+        "points": 12
+      },
+      {
+        "answer": "Prismarine",
+        "points": 8
+      }
+    ]
+  },
+  {
+    "question": "Name a block that is mostly red",
+    "answers": [
+      {
+        "answer": "Red Candle",
+        "points": 20
+      }
+    ]
+  },
+  {
+    "question": "Name a particle",
+    "answers": [
+      {
+        "answer": "Gust Emitter Small",
+        "points": 30
+      },
+      {
+        "answer": "Balloon Gas",
+        "points": 25
+      },
+      {
+        "answer": "Barrier",
+        "points": 25
+      },
+      {
+        "answer": "Basic Bubble",
+        "points": 25
+      },
+      {
+        "answer": "Basic Portal",
+        "points": 25
+      },
+      {
+        "answer": "Basic Smoke",
+        "points": 25
+      },
+      {
+        "answer": "Bleach",
+        "points": 25
+      },
+      {
+        "answer": "Block Crumble",
+        "points": 25
+      },
+      {
+        "answer": "Block Destruct",
+        "points": 25
+      },
+      {
+        "answer": "Block Marker",
+        "points": 25
+      },
+      {
+        "answer": "Block Slide",
+        "points": 25
+      },
+      {
+        "answer": "Breeze Ground",
+        "points": 25
+      },
+      {
+        "answer": "Bubble Pop",
+        "points": 25
+      },
+      {
+        "answer": "Campfire Signal Smoke",
+        "points": 25
+      },
+      {
+        "answer": "Cauldron Bubble",
+        "points": 25
+      },
+      {
+        "answer": "Cauldron Splash",
+        "points": 25
+      },
+      {
+        "answer": "Colored Flame",
+        "points": 25
+      },
+      {
+        "answer": "Composter",
+        "points": 25
+      },
+      {
+        "answer": "Conduit",
+        "points": 25
+      },
+      {
+        "answer": "Copper Fire Flame",
+        "points": 25
+      },
+      {
+        "answer": "Creaking Crumble",
+        "points": 25
+      },
+      {
+        "answer": "Creaking Heart Trail",
+        "points": 25
+      },
+      {
+        "answer": "Current Down",
+        "points": 25
+      },
+      {
+        "answer": "Depth Suspend",
+        "points": 25
+      },
+      {
+        "answer": "Dragon Breath Fire",
+        "points": 25
+      },
+      {
+        "answer": "Dragon Death Explosion",
+        "points": 25
+      },
+      {
+        "answer": "Dragon Destroy Block",
+        "points": 25
+      },
+      {
+        "answer": "Dripping Dripstone Water",
+        "points": 25
+      },
+      {
+        "answer": "Dripping Honey",
+        "points": 25
+      },
+      {
+        "answer": "Dripping Obsidian Tear",
+        "points": 25
+      },
+      {
+        "answer": "Droplet",
+        "points": 25
+      },
+      {
+        "answer": "Dust Color Transition",
+        "points": 25
+      },
+      {
+        "answer": "Dust Pillar",
+        "points": 25
+      },
+      {
+        "answer": "Dust Plume",
+        "points": 25
+      },
+      {
+        "answer": "Egg Crack",
+        "points": 25
+      },
+      {
+        "answer": "Evocation Fang",
+        "points": 25
+      },
+      {
+        "answer": "Evoker Spell",
+        "points": 25
+      },
+      {
+        "answer": "Explosion Emitter",
+        "points": 25
+      },
+      {
+        "answer": "Eyeblossom Close",
+        "points": 25
+      },
+      {
+        "answer": "Eyeblossom Open",
+        "points": 25
+      },
+      {
+        "answer": "Falling Border Dust",
+        "points": 25
+      },
+      {
+        "answer": "Falling Dripstone Lava",
+        "points": 25
+      },
+      {
+        "answer": "Falling Dripstone Water",
+        "points": 25
+      },
+      {
+        "answer": "Falling Honey",
+        "points": 25
+      },
+      {
+        "answer": "Falling Lava",
+        "points": 25
+      },
+      {
+        "answer": "Falling Nectar",
+        "points": 25
+      },
+      {
+        "answer": "Falling Obsidian Tear",
+        "points": 25
+      },
+      {
+        "answer": "Falling Spore Blossom",
+        "points": 25
+      },
+      {
+        "answer": "Falling Water",
+        "points": 25
+      },
+      {
+        "answer": "Fish Hook",
+        "points": 25
+      },
+      {
+        "answer": "Fishing",
+        "points": 25
+      },
+      {
+        "answer": "Flash",
+        "points": 25
+      },
+      {
+        "answer": "Footprint",
+        "points": 25
+      },
+      {
+        "answer": "Freezing",
+        "points": 25
+      },
+      {
+        "answer": "Geyser Base",
+        "points": 25
+      },
+      {
+        "answer": "Geyser Plume",
+        "points": 25
+      },
+      {
+        "answer": "Geyser Poof",
+        "points": 25
+      },
+      {
+        "answer": "Guardian Attack",
+        "points": 25
+      },
+      {
+        "answer": "Guardian Water Move",
+        "points": 25
+      },
+      {
+        "answer": "Gust",
+        "points": 25
+      },
+      {
+        "answer": "Gust Dust",
+        "points": 25
+      },
+      {
+        "answer": "Gust Emitter Large",
+        "points": 25
+      },
+      {
+        "answer": "Infested",
+        "points": 25
+      },
+      {
+        "answer": "Ink Emitter",
+        "points": 25
+      },
+      {
+        "answer": "Instant Effect",
+        "points": 25
+      },
+      {
+        "answer": "Item",
+        "points": 25
+      },
+      {
+        "answer": "Item Cobweb",
+        "points": 25
+      },
+      {
+        "answer": "Item Snowball",
+        "points": 25
+      },
+      {
+        "answer": "Landing Honey",
+        "points": 25
+      },
+      {
+        "answer": "Landing Lava",
+        "points": 25
+      },
+      {
+        "answer": "Landing Obsidian Tear",
+        "points": 25
+      },
+      {
+        "answer": "Magnesium Salts",
+        "points": 25
+      },
+      {
+        "answer": "Mob Block Spawn",
+        "points": 25
+      },
+      {
+        "answer": "Mob Flame",
+        "points": 25
+      },
+      {
+        "answer": "Mob Spell Ambient",
+        "points": 25
+      },
+      {
+        "answer": "Mycelium",
+        "points": 25
+      },
+      {
+        "answer": "Mycelium Dust",
+        "points": 25
+      },
+      {
+        "answer": "Nautilus",
+        "points": 25
+      },
+      {
+        "answer": "Nautilus Bubbles",
+        "points": 25
+      },
+      {
+        "answer": "Noxious Gas",
+        "points": 25
+      },
+      {
+        "answer": "Noxious Gas Cloud",
+        "points": 25
+      },
+      {
+        "answer": "Obsidian Glow Dust",
+        "points": 25
+      },
+      {
+        "answer": "Phantom Trail",
+        "points": 25
+      },
+      {
+        "answer": "Raid Omen Ambient",
+        "points": 25
+      },
+      {
+        "answer": "Rain Splash",
+        "points": 25
+      },
+      {
+        "answer": "Reset Mob Growth",
+        "points": 25
+      },
+      {
+        "answer": "Reverse Portal",
+        "points": 25
+      },
+      {
+        "answer": "Rising Border Dust",
+        "points": 25
+      },
+      {
+        "answer": "Scrape",
+        "points": 25
+      },
+      {
+        "answer": "Sculk Charge Pop",
+        "points": 25
+      },
+      {
+        "answer": "Sculk Sensor Redstone",
+        "points": 25
+      },
+      {
+        "answer": "Silverfish Grief",
+        "points": 25
+      },
+      {
+        "answer": "Small Flame",
+        "points": 25
+      },
+      {
+        "answer": "Small Gust",
+        "points": 25
+      },
+      {
+        "answer": "Smash Ground",
+        "points": 25
+      },
+      {
+        "answer": "Smoke Puff",
+        "points": 25
+      },
+      {
+        "answer": "Spit",
+        "points": 25
+      },
+      {
+        "answer": "Sponge Absorb Water",
+        "points": 25
+      },
+      {
+        "answer": "Squid Flee",
+        "points": 25
+      },
+      {
+        "answer": "Squid Ink",
+        "points": 25
+      },
+      {
+        "answer": "Sulfur Cube Goo",
+        "points": 25
+      },
+      {
+        "answer": "Take",
+        "points": 25
+      },
+      {
+        "answer": "Tinted Leaves",
+        "points": 25
+      },
+      {
+        "answer": "Trail",
+        "points": 25
+      },
+      {
+        "answer": "Trial Spawner Detection",
+        "points": 25
+      },
+      {
+        "answer": "Trial Spawner Detection Ominous",
+        "points": 25
+      },
+      {
+        "answer": "Underwater",
+        "points": 25
+      },
+      {
+        "answer": "Vault Connection",
+        "points": 25
+      },
+      {
+        "answer": "Vibration",
+        "points": 25
+      },
+      {
+        "answer": "Warden Dig",
+        "points": 25
+      },
+      {
+        "answer": "Warped Spore",
+        "points": 25
+      },
+      {
+        "answer": "Water Evaporation",
+        "points": 25
+      },
+      {
+        "answer": "Water Wake",
+        "points": 25
+      },
+      {
+        "answer": "Wax Off",
+        "points": 25
+      },
+      {
+        "answer": "Wax On",
+        "points": 25
+      },
+      {
+        "answer": "Weaving",
+        "points": 25
+      },
+      {
+        "answer": "White Smoke",
+        "points": 25
+      },
+      {
+        "answer": "Yellow Poplar Leaves",
+        "points": 25
+      },
+      {
+        "answer": "Breaking Item",
+        "points": 24
+      },
+      {
+        "answer": "Dripping Dripstone Lava",
+        "points": 24
+      },
+      {
+        "answer": "Geyser",
+        "points": 24
+      },
+      {
+        "answer": "Item Slime",
+        "points": 24
+      },
+      {
+        "answer": "Ominous Spawning",
+        "points": 24
+      },
+      {
+        "answer": "Orange Poplar Leaves",
+        "points": 24
+      },
+      {
+        "answer": "Pause Mob Growth",
+        "points": 24
+      },
+      {
+        "answer": "Sculk Charge",
+        "points": 24
+      },
+      {
+        "answer": "Sculk Soul",
+        "points": 24
+      },
+      {
+        "answer": "Shulker Bullet",
+        "points": 24
+      },
+      {
+        "answer": "Sneeze",
+        "points": 24
+      },
+      {
+        "answer": "Sparkler",
+        "points": 24
+      },
+      {
+        "answer": "Trial Omen",
+        "points": 24
+      },
+      {
+        "answer": "Bubble Column Up",
+        "points": 23
+      },
+      {
+        "answer": "Death Explosion",
+        "points": 23
+      },
+      {
+        "answer": "Dolphin",
+        "points": 23
+      },
+      {
+        "answer": "Footstep",
+        "points": 23
+      },
+      {
+        "answer": "Glow Squid Ink",
+        "points": 23
+      },
+      {
+        "answer": "Magical Critical Hit",
+        "points": 23
+      },
+      {
+        "answer": "Raid Omen",
+        "points": 23
+      },
+      {
+        "answer": "Shriek",
+        "points": 23
+      },
+      {
+        "answer": "Blue Spores",
+        "points": 22
+      },
+      {
+        "answer": "Crimson Spore",
+        "points": 22
+      },
+      {
+        "answer": "Elder Guardian",
+        "points": 22
+      },
+      {
+        "answer": "End Chest",
+        "points": 22
+      },
+      {
+        "answer": "Oozing",
+        "points": 22
+      },
+      {
+        "answer": "Pale Oak Leaves",
+        "points": 22
+      },
+      {
+        "answer": "Sonic Boom",
+        "points": 22
+      },
+      {
+        "answer": "Sulfur Bubbles",
+        "points": 22
+      },
+      {
+        "answer": "White Ash",
+        "points": 22
+      },
+      {
+        "answer": "Ash",
+        "points": 21
+      },
+      {
+        "answer": "Block",
+        "points": 21
+      },
+      {
+        "answer": "Cherry Leaves",
+        "points": 16
+      }
+    ]
+  },
+  {
+    "question": "Name an ore",
+    "answers": [
+      {
+        "answer": "Nether Gold Ore",
+        "points": 30
+      },
+      {
+        "answer": "Deepslate Poisonous Potato Ore",
+        "points": 25
+      },
+      {
+        "answer": "Poisonous Potato Ore",
+        "points": 25
+      },
+      {
+        "answer": "Potone Copper Ore",
+        "points": 25
+      },
+      {
+        "answer": "Potone Diamond Ore",
+        "points": 25
+      },
+      {
+        "answer": "Potone Gold Ore",
+        "points": 25
+      },
+      {
+        "answer": "Potone Iron Ore",
+        "points": 25
+      },
+      {
+        "answer": "Potone Lapis Lazuli Ore",
+        "points": 25
+      },
+      {
+        "answer": "Potone Redstone Ore",
+        "points": 25
+      },
+      {
+        "answer": "Resin Ore",
+        "points": 25
+      },
+      {
+        "answer": "Deepslate Diamond Ore",
+        "points": 18
+      },
+      {
+        "answer": "Gilded Blackstone",
+        "points": 17
+      },
+      {
+        "answer": "Iron Ore",
+        "points": 16
+      },
+      {
+        "answer": "Deepslate Gold Ore",
+        "points": 16
+      },
+      {
+        "answer": "Deepslate Iron Ore",
+        "points": 16
+      },
+      {
+        "answer": "Diamond Ore",
+        "points": 16
+      },
+      {
+        "answer": "Gold Ore",
+        "points": 15
+      },
+      {
+        "answer": "Ancient Debris",
+        "points": 14
+      },
+      {
+        "answer": "Coal Ore",
+        "points": 14
+      },
+      {
+        "answer": "Redstone Ore",
+        "points": 14
+      },
+      {
+        "answer": "Deepslate Lapis Lazuli Ore",
+        "points": 13
+      },
+      {
+        "answer": "Deepslate Redstone Ore",
+        "points": 13
+      },
+      {
+        "answer": "Emerald Ore",
+        "points": 13
+      },
+      {
+        "answer": "Copper Ore",
+        "points": 12
+      },
+      {
+        "answer": "Lapis Lazuli Ore",
+        "points": 12
+      },
+      {
+        "answer": "Deepslate Emerald Ore",
+        "points": 11
+      },
+      {
+        "answer": "Deepslate Coal Ore",
+        "points": 10
+      },
+      {
+        "answer": "Deepslate Copper Ore",
+        "points": 10
+      },
+      {
+        "answer": "Nether Quartz Ore",
+        "points": 10
+      }
+    ]
+  },
+  {
+    "question": "Name a mob that runs away from something",
+    "answers": [
+      {
+        "answer": "Creeper",
+        "points": 8
+      }
+    ]
+  },
+  {
+    "question": "Name a block you can find in a village",
+    "answers": [
+      {
+        "answer": "Oak Fence Gate",
+        "points": 22
+      }
+    ]
+  },
+  {
+    "question": "Name a type of Minecraft video you'd see on YouTube",
+    "answers": [
+      {
+        "answer": "Top 10",
+        "points": 30
+      },
+      {
+        "answer": "100 Players",
+        "points": 25
+      },
+      {
+        "answer": "Base Hunting",
+        "points": 25
+      },
+      {
+        "answer": "Behind the Scenes",
+        "points": 25
+      },
+      {
+        "answer": "Block Shuffle",
+        "points": 25
+      },
+      {
+        "answer": "Build Swap",
+        "points": 25
+      },
+      {
+        "answer": "Catching Hackers",
+        "points": 25
+      },
+      {
+        "answer": "Death Swap",
+        "points": 25
+      },
+      {
+        "answer": "Documentary",
+        "points": 25
+      },
+      {
+        "answer": "Dropper",
+        "points": 25
+      },
+      {
+        "answer": "Egg Wars",
+        "points": 25
+      },
+      {
+        "answer": "Find the Button",
+        "points": 25
+      },
+      {
+        "answer": "Guess the Build",
+        "points": 25
+      },
+      {
+        "answer": "Iceberg",
+        "points": 25
+      },
+      {
+        "answer": "Meme Review",
+        "points": 25
+      },
+      {
+        "answer": "Movie",
+        "points": 25
+      },
+      {
+        "answer": "Murder Mystery",
+        "points": 25
+      },
+      {
+        "answer": "Video Essay",
+        "points": 25
+      },
+      {
+        "answer": "Bingo",
+        "points": 24
+      },
+      {
+        "answer": "Civilization",
+        "points": 24
+      },
+      {
+        "answer": "Command Block Creations",
+        "points": 24
+      },
+      {
+        "answer": "Commentary",
+        "points": 24
+      },
+      {
+        "answer": "Comparison",
+        "points": 24
+      },
+      {
+        "answer": "Escape Room",
+        "points": 24
+      },
+      {
+        "answer": "Experiments",
+        "points": 24
+      },
+      {
+        "answer": "Mob Battle",
+        "points": 24
+      },
+      {
+        "answer": "Shader Showcase",
+        "points": 24
+      },
+      {
+        "answer": "Texture Pack Showcase",
+        "points": 24
+      },
+      {
+        "answer": "Trapping",
+        "points": 24
+      },
+      {
+        "answer": "ARG",
+        "points": 23
+      },
+      {
+        "answer": "ASMR",
+        "points": 23
+      },
+      {
+        "answer": "Build Timelapse",
+        "points": 23
+      },
+      {
+        "answer": "Tier List",
+        "points": 23
+      },
+      {
+        "answer": "Update Review",
+        "points": 23
+      },
+      {
+        "answer": "Build Showcase",
+        "points": 22
+      },
+      {
+        "answer": "Facts",
+        "points": 22
+      },
+      {
+        "answer": "Glitches and Hacks",
+        "points": 22
+      },
+      {
+        "answer": "Livestream",
+        "points": 22
+      },
+      {
+        "answer": "Reaction",
+        "points": 22
+      },
+      {
+        "answer": "Hide and Seek",
+        "points": 21
+      },
+      {
+        "answer": "Map Showcase",
+        "points": 21
+      },
+      {
+        "answer": "Montage",
+        "points": 21
+      },
+      {
+        "answer": "Build Battle",
+        "points": 20
+      },
+      {
+        "answer": "Hunger Games",
+        "points": 20
+      },
+      {
+        "answer": "Minigames",
+        "points": 20
+      },
+      {
+        "answer": "Farm Tutorial",
+        "points": 19
+      },
+      {
+        "answer": "Horror",
+        "points": 19
+      },
+      {
+        "answer": "Lore",
+        "points": 19
+      },
+      {
+        "answer": "Modpack Series",
+        "points": 19
+      },
+      {
+        "answer": "Roleplay",
+        "points": 19
+      },
+      {
+        "answer": "Lucky Block",
+        "points": 18
+      },
+      {
+        "answer": "Music Video",
+        "points": 18
+      },
+      {
+        "answer": "Noob vs Pro",
+        "points": 18
+      },
+      {
+        "answer": "Parkour",
+        "points": 18
+      },
+      {
+        "answer": "Seed Showcase",
+        "points": 18
+      },
+      {
+        "answer": "Skyblock",
+        "points": 17
+      },
+      {
+        "answer": "One Block",
+        "points": 17
+      },
+      {
+        "answer": "Trolling",
+        "points": 17
+      },
+      {
+        "answer": "Animation",
+        "points": 16
+      },
+      {
+        "answer": "Funny Moments",
+        "points": 16
+      },
+      {
+        "answer": "Redstone Tutorial",
+        "points": 16
+      },
+      {
+        "answer": "Shorts",
+        "points": 16
+      },
+      {
+        "answer": "Bedwars",
+        "points": 15
+      },
+      {
+        "answer": "Build Tutorial",
+        "points": 14
+      },
+      {
+        "answer": "Minecraft But",
+        "points": 14
+      },
+      {
+        "answer": "Mod Showcase",
+        "points": 14
+      },
+      {
+        "answer": "Challenge",
+        "points": 13
+      },
+      {
+        "answer": "PvP",
+        "points": 13
+      },
+      {
+        "answer": "Hardcore Series",
+        "points": 12
+      },
+      {
+        "answer": "Manhunt",
+        "points": 12
+      },
+      {
+        "answer": "Server Series",
+        "points": 12
+      },
+      {
+        "answer": "100 Days",
+        "points": 11
+      },
+      {
+        "answer": "Speedrun",
+        "points": 11
+      },
+      {
+        "answer": "Survival Series",
+        "points": 11
+      },
+      {
+        "answer": "Tutorial",
+        "points": 11
+      },
+      {
+        "answer": "Let's Play",
+        "points": 8
+      }
+    ]
+  },
+  {
+    "question": "Name something connected to the Wither",
+    "answers": [
+      {
+        "answer": "Test Instance Block",
+        "points": 30
+      },
+      {
+        "answer": "advancement:spooky_scary_skeleton",
+        "points": 25
+      },
+      {
+        "answer": "Allow",
+        "points": 25
+      },
+      {
+        "answer": "Arrow of Decay",
+        "points": 25
+      },
+      {
+        "answer": "biome:soul_sand_valley",
+        "points": 25
+      },
+      {
+        "answer": "Black Dye",
+        "points": 25
+      },
+      {
+        "answer": "Border",
+        "points": 25
+      },
+      {
+        "answer": "Chain Command Block",
+        "points": 25
+      },
+      {
+        "answer": "Deny",
+        "points": 25
+      },
+      {
+        "answer": "End Gateway",
+        "points": 25
+      },
+      {
+        "answer": "Jigsaw Block",
+        "points": 25
+      },
+      {
+        "answer": "Light",
+        "points": 25
+      },
+      {
+        "answer": "Moving Piston",
+        "points": 25
+      },
+      {
+        "answer": "Repeating Command Block",
+        "points": 25
+      },
+      {
+        "answer": "Structure Block",
+        "points": 25
+      },
+      {
+        "answer": "Structure Void",
+        "points": 25
+      },
+      {
+        "answer": "structure:fortress",
+        "points": 25
+      },
+      {
+        "answer": "Suspicious Stew",
+        "points": 25
+      },
+      {
+        "answer": "Test Block",
+        "points": 25
+      },
+      {
+        "answer": "The Beginning?",
+        "points": 25
+      },
+      {
+        "answer": "Wither Skeleton Spawn Egg",
+        "points": 25
+      },
+      {
+        "answer": "Withering Heights",
+        "points": 25
+      },
+      {
+        "answer": "End Portal",
+        "points": 24
+      },
+      {
+        "answer": "Instant Damage",
+        "points": 24
+      },
+      {
+        "answer": "Name Tag",
+        "points": 24
+      },
+      {
+        "answer": "Nether Portal",
+        "points": 23
+      },
+      {
+        "answer": "Wither Spawn Egg",
+        "points": 23
+      },
+      {
+        "answer": "Blue Wither Skull",
+        "points": 22
+      },
+      {
+        "answer": "Instant Health",
+        "points": 21
+      },
+      {
+        "answer": "Reinforced Deepslate",
+        "points": 19
+      },
+      {
+        "answer": "Barrier",
+        "points": 18
+      },
+      {
+        "answer": "Smite",
+        "points": 18
+      },
+      {
+        "answer": "Wither (Painting)",
+        "points": 18
+      },
+      {
+        "answer": "End Portal Frame",
+        "points": 17
+      },
+      {
+        "answer": "Milk Bucket",
+        "points": 17
+      },
+      {
+        "answer": "Command Block",
+        "points": 16
+      },
+      {
+        "answer": "Obsidian",
+        "points": 14
+      },
+      {
+        "answer": "Bedrock",
+        "points": 13
+      },
+      {
+        "answer": "Soul Soil",
+        "points": 13
+      },
+      {
+        "answer": "Wither Skull",
+        "points": 13
+      },
+      {
+        "answer": "Wither",
+        "points": 12
+      },
+      {
+        "answer": "Beacon",
+        "points": 11
+      },
+      {
+        "answer": "Wither Skeleton",
+        "points": 11
+      },
+      {
+        "answer": "Wither Rose",
+        "points": 9
+      },
+      {
+        "answer": "Nether Star",
+        "points": 9
+      },
+      {
+        "answer": "Wither Skeleton Skull",
+        "points": 9
+      },
+      {
+        "answer": "Soul Sand",
+        "points": 8
+      }
+    ]
+  },
+  {
+    "question": "Name a block an Enderman can pick up",
+    "answers": [
+      {
+        "answer": "Allium",
+        "points": 30
+      },
+      {
+        "answer": "Blue Orchid",
+        "points": 25
+      },
+      {
+        "answer": "Corrupted Peelgrass Block",
+        "points": 25
+      },
+      {
+        "answer": "Crimson Nylium",
+        "points": 25
+      },
+      {
+        "answer": "Crimson Roots",
+        "points": 25
+      },
+      {
+        "answer": "Golden Dandelion",
+        "points": 25
+      },
+      {
+        "answer": "Gravtater",
+        "points": 25
+      },
+      {
+        "answer": "Muddy Mangrove Roots",
+        "points": 25
+      },
+      {
+        "answer": "Open Eyeblossom",
+        "points": 25
+      },
+      {
+        "answer": "Pale Moss Block",
+        "points": 25
+      },
+      {
+        "answer": "Peelgrass Block",
+        "points": 25
+      },
+      {
+        "answer": "Pink Tulip",
+        "points": 25
+      },
+      {
+        "answer": "Potato Flower",
+        "points": 25
+      },
+      {
+        "answer": "Red Tulip",
+        "points": 25
+      },
+      {
+        "answer": "Rooted Dirt",
+        "points": 25
+      },
+      {
+        "answer": "Terre de Pomme",
+        "points": 25
+      },
+      {
+        "answer": "Torchflower",
+        "points": 25
+      },
+      {
+        "answer": "White Tulip",
+        "points": 25
+      },
+      {
+        "answer": "Wither Rose",
+        "points": 25
+      },
+      {
+        "answer": "Brown Mushroom",
+        "points": 22
+      },
+      {
+        "answer": "Cactus",
+        "points": 21
+      },
+      {
+        "answer": "Azure Bluet",
+        "points": 19
+      },
+      {
+        "answer": "Closed Eyeblossom",
+        "points": 19
+      },
+      {
+        "answer": "Cornflower",
+        "points": 19
+      },
+      {
+        "answer": "Crimson Fungus",
+        "points": 19
+      },
+      {
+        "answer": "Moss Block",
+        "points": 19
+      },
+      {
+        "answer": "Oxeye Daisy",
+        "points": 19
+      },
+      {
+        "answer": "Clay",
+        "points": 18
+      },
+      {
+        "answer": "Coarse Dirt",
+        "points": 18
+      },
+      {
+        "answer": "Dandelion",
+        "points": 18
+      },
+      {
+        "answer": "Poppy",
+        "points": 18
+      },
+      {
+        "answer": "Red Sand",
+        "points": 18
+      },
+      {
+        "answer": "Orange Tulip",
+        "points": 17
+      },
+      {
+        "answer": "Cactus Flower",
+        "points": 16
+      },
+      {
+        "answer": "Lily of the Valley",
+        "points": 16
+      },
+      {
+        "answer": "Melon",
+        "points": 16
+      },
+      {
+        "answer": "Mud",
+        "points": 16
+      },
+      {
+        "answer": "Warped Roots",
+        "points": 16
+      },
+      {
+        "answer": "Podzol",
+        "points": 15
+      },
+      {
+        "answer": "Red Mushroom",
+        "points": 15
+      },
+      {
+        "answer": "Warped Fungus",
+        "points": 14
+      },
+      {
+        "answer": "Carved Pumpkin",
+        "points": 13
+      },
+      {
+        "answer": "Mycelium",
+        "points": 12
+      },
+      {
+        "answer": "Sand",
+        "points": 12
+      },
+      {
+        "answer": "Dirt",
+        "points": 11
+      },
+      {
+        "answer": "Warped Nylium",
+        "points": 11
+      },
+      {
+        "answer": "Gravel",
+        "points": 10
+      },
+      {
+        "answer": "Pumpkin",
+        "points": 10
+      },
+      {
+        "answer": "TNT",
+        "points": 10
+      },
+      {
+        "answer": "Grass Block",
+        "points": 9
+      }
+    ]
+  },
+  {
+    "question": "Name a block you can't break in Survival",
+    "answers": [
+      {
+        "answer": "Allow",
+        "points": 30
+      },
+      {
+        "answer": "An Ant",
+        "points": 25
+      },
+      {
+        "answer": "Funky Portal",
+        "points": 25
+      },
+      {
+        "answer": "Leftover",
+        "points": 25
+      },
+      {
+        "answer": "Mine Crafter",
+        "points": 25
+      },
+      {
+        "answer": "Mine Revisitor",
+        "points": 25
+      },
+      {
+        "answer": "Moving Piston",
+        "points": 25
+      },
+      {
+        "answer": "Potato Portal",
+        "points": 25
+      },
+      {
+        "answer": "Shimmering Door",
+        "points": 25
+      },
+      {
+        "answer": "Sky",
+        "points": 25
+      },
+      {
+        "answer": "Invisible Bedrock",
+        "points": 23
+      },
+      {
+        "answer": "Deny",
+        "points": 21
+      },
+      {
+        "answer": "Test Instance Block",
+        "points": 21
+      },
+      {
+        "answer": "Border",
+        "points": 20
+      },
+      {
+        "answer": "Test Block",
+        "points": 19
+      },
+      {
+        "answer": "End Gateway",
+        "points": 17
+      },
+      {
+        "answer": "Light",
+        "points": 15
+      },
+      {
+        "answer": "Nether Portal",
+        "points": 15
+      },
+      {
+        "answer": "Jigsaw Block",
+        "points": 14
+      },
+      {
+        "answer": "End Portal",
+        "points": 14
+      },
+      {
+        "answer": "Chain Command Block",
+        "points": 13
+      },
+      {
+        "answer": "Repeating Command Block",
+        "points": 13
+      },
+      {
+        "answer": "End Portal Frame",
+        "points": 11
+      },
+      {
+        "answer": "Structure Block",
+        "points": 11
+      },
+      {
+        "answer": "Barrier",
+        "points": 9
+      },
+      {
+        "answer": "Command Block",
+        "points": 9
+      },
+      {
+        "answer": "Bedrock",
+        "points": 7
+      }
+    ]
+  },
+  {
+    "question": "Name a block that reacts when you hit it with an arrow",
+    "answers": [
+      {
+        "answer": "Large Amethyst Bud",
+        "points": 30
+      },
+      {
+        "answer": "Budding Amethyst",
+        "points": 25
+      },
+      {
+        "answer": "Frying Table",
+        "points": 25
+      },
+      {
+        "answer": "Glow Item Frame",
+        "points": 25
+      },
+      {
+        "answer": "Medium Amethyst Bud",
+        "points": 25
+      },
+      {
+        "answer": "Potato Button",
+        "points": 25
+      },
+      {
+        "answer": "Small Amethyst Bud",
+        "points": 25
+      },
+      {
+        "answer": "Soul Campfire",
+        "points": 25
+      },
+      {
+        "answer": "Calibrated Sculk Sensor",
+        "points": 22
+      },
+      {
+        "answer": "Powder Snow",
+        "points": 21
+      },
+      {
+        "answer": "Sculk Shrieker",
+        "points": 21
+      },
+      {
+        "answer": "Heavy Weighted Pressure Plate",
+        "points": 20
+      },
+      {
+        "answer": "Light Weighted Pressure Plate",
+        "points": 19
+      },
+      {
+        "answer": "Painting",
+        "points": 17
+      },
+      {
+        "answer": "Armor Stand",
+        "points": 16
+      },
+      {
+        "answer": "Block of Amethyst",
+        "points": 16
+      },
+      {
+        "answer": "Sculk Sensor",
+        "points": 16
+      },
+      {
+        "answer": "String",
+        "points": 16
+      },
+      {
+        "answer": "Amethyst Cluster",
+        "points": 15
+      },
+      {
+        "answer": "Big Dripleaf",
+        "points": 15
+      },
+      {
+        "answer": "Chorus Flower",
+        "points": 15
+      },
+      {
+        "answer": "Item Frame",
+        "points": 15
+      },
+      {
+        "answer": "Campfire",
+        "points": 14
+      },
+      {
+        "answer": "Candle",
+        "points": 13
+      },
+      {
+        "answer": "Decorated Pot",
+        "points": 13
+      },
+      {
+        "answer": "Bell",
+        "points": 12
+      },
+      {
+        "answer": "Pressure Plate",
+        "points": 11
+      },
+      {
+        "answer": "TNT",
+        "points": 10
+      },
+      {
+        "answer": "Button",
+        "points": 9
+      },
+      {
+        "answer": "Target",
+        "points": 7
+      }
+    ]
+  },
+  {
+    "question": "Name something you can find in a chest in a structure",
+    "answers": [
+      {
+        "answer": "Detector Rail",
+        "points": 30
+      },
+      {
+        "answer": "Acacia Log",
+        "points": 25
+      },
+      {
+        "answer": "Acacia Planks",
+        "points": 25
+      },
+      {
+        "answer": "Acacia Sapling",
+        "points": 25
+      },
+      {
+        "answer": "Arrow of Slowness",
+        "points": 25
+      },
+      {
+        "answer": "Baked Potato",
+        "points": 25
+      },
+      {
+        "answer": "Bamboo Camp Map",
+        "points": 25
+      },
+      {
+        "answer": "Bamboo Hanging Sign",
+        "points": 25
+      },
+      {
+        "answer": "Bamboo Planks",
+        "points": 25
+      },
+      {
+        "answer": "Barrel",
+        "points": 25
+      },
+      {
+        "answer": "Beetroot Soup",
+        "points": 25
+      },
+      {
+        "answer": "Birch Forest Camp Map",
+        "points": 25
+      },
+      {
+        "answer": "Birch Log",
+        "points": 25
+      },
+      {
+        "answer": "Birch Sapling",
+        "points": 25
+      },
+      {
+        "answer": "Black Wool",
+        "points": 25
+      },
+      {
+        "answer": "Block of Emerald",
+        "points": 25
+      },
+      {
+        "answer": "Block of Gold",
+        "points": 25
+      },
+      {
+        "answer": "Blue Key",
+        "points": 25
+      },
+      {
+        "answer": "Bolt Armor Trim",
+        "points": 25
+      },
+      {
+        "answer": "Bow",
+        "points": 25
+      },
+      {
+        "answer": "Brown Mushroom",
+        "points": 25
+      },
+      {
+        "answer": "Brown Wool",
+        "points": 25
+      },
+      {
+        "answer": "Bundle",
+        "points": 25
+      },
+      {
+        "answer": "Buried Mineshaft Map",
+        "points": 25
+      },
+      {
+        "answer": "Buried Trial Chambers Map",
+        "points": 25
+      },
+      {
+        "answer": "Cactus",
+        "points": 25
+      },
+      {
+        "answer": "Candle",
+        "points": 25
+      },
+      {
+        "answer": "Carrot",
+        "points": 25
+      },
+      {
+        "answer": "Chainmail Boots",
+        "points": 25
+      },
+      {
+        "answer": "Chainmail Chestplate",
+        "points": 25
+      },
+      {
+        "answer": "Chainmail Helmet",
+        "points": 25
+      },
+      {
+        "answer": "Chainmail Leggings",
+        "points": 25
+      },
+      {
+        "answer": "Cherry Grove Camp Map",
+        "points": 25
+      },
+      {
+        "answer": "Chiseled Soulshale",
+        "points": 25
+      },
+      {
+        "answer": "Clay Ball",
+        "points": 25
+      },
+      {
+        "answer": "Coast Armor Trim",
+        "points": 25
+      },
+      {
+        "answer": "Cocoa Beans",
+        "points": 25
+      },
+      {
+        "answer": "Cooked Salmon",
+        "points": 25
+      },
+      {
+        "answer": "Copper Axe",
+        "points": 25
+      },
+      {
+        "answer": "Copper Boots",
+        "points": 25
+      },
+      {
+        "answer": "Copper Chestplate",
+        "points": 25
+      },
+      {
+        "answer": "Copper Leggings",
+        "points": 25
+      },
+      {
+        "answer": "Copper Nautilus Armor",
+        "points": 25
+      },
+      {
+        "answer": "Copper Sword",
+        "points": 25
+      },
+      {
+        "answer": "Crimson Fungus",
+        "points": 25
+      },
+      {
+        "answer": "Crimson Nylium",
+        "points": 25
+      },
+      {
+        "answer": "Crimson Roots",
+        "points": 25
+      },
+      {
+        "answer": "Dandelion",
+        "points": 25
+      },
+      {
+        "answer": "Dappled Forest Camp Map",
+        "points": 25
+      },
+      {
+        "answer": "Dark Oak Log",
+        "points": 25
+      },
+      {
+        "answer": "Dark Oak Sapling",
+        "points": 25
+      },
+      {
+        "answer": "Desert Pyramid Map",
+        "points": 25
+      },
+      {
+        "answer": "Diamond Boots",
+        "points": 25
+      },
+      {
+        "answer": "Diamond Helmet",
+        "points": 25
+      },
+      {
+        "answer": "Diamond Leggings",
+        "points": 25
+      },
+      {
+        "answer": "Diamond Shovel",
+        "points": 25
+      },
+      {
+        "answer": "Diamond Spear",
+        "points": 25
+      },
+      {
+        "answer": "Egg",
+        "points": 25
+      },
+      {
+        "answer": "Empty Map",
+        "points": 25
+      },
+      {
+        "answer": "enchantment:soul_speed",
+        "points": 25
+      },
+      {
+        "answer": "enchantment:swift_sneak",
+        "points": 25
+      },
+      {
+        "answer": "enchantment:wind_burst",
+        "points": 25
+      },
+      {
+        "answer": "Feather",
+        "points": 25
+      },
+      {
+        "answer": "Flint and Steel",
+        "points": 25
+      },
+      {
+        "answer": "Flow Armor Trim",
+        "points": 25
+      },
+      {
+        "answer": "Flow Banner Pattern",
+        "points": 25
+      },
+      {
+        "answer": "Flower Forest Camp Map",
+        "points": 25
+      },
+      {
+        "answer": "Flower Pot",
+        "points": 25
+      },
+      {
+        "answer": "Furnace",
+        "points": 25
+      },
+      {
+        "answer": "Glass Bottle",
+        "points": 25
+      },
+      {
+        "answer": "Glistering Melon Slice",
+        "points": 25
+      },
+      {
+        "answer": "Glowstone",
+        "points": 25
+      },
+      {
+        "answer": "Golden Axe",
+        "points": 25
+      },
+      {
+        "answer": "Golden Boots",
+        "points": 25
+      },
+      {
+        "answer": "Golden Carrot",
+        "points": 25
+      },
+      {
+        "answer": "Golden Chestplate",
+        "points": 25
+      },
+      {
+        "answer": "Golden Helmet",
+        "points": 25
+      },
+      {
+        "answer": "Golden Leggings",
+        "points": 25
+      },
+      {
+        "answer": "Golden Nautilus Armor",
+        "points": 25
+      },
+      {
+        "answer": "Golden Pickaxe",
+        "points": 25
+      },
+      {
+        "answer": "Gray Wool",
+        "points": 25
+      },
+      {
+        "answer": "Green Dye",
+        "points": 25
+      },
+      {
+        "answer": "Guster Banner Pattern",
+        "points": 25
+      },
+      {
+        "answer": "Heavy Core",
+        "points": 25
+      },
+      {
+        "answer": "Honey Bottle",
+        "points": 25
+      },
+      {
+        "answer": "Honeycomb",
+        "points": 25
+      },
+      {
+        "answer": "Ink Sac",
+        "points": 25
+      },
+      {
+        "answer": "Iron Axe",
+        "points": 25
+      },
+      {
+        "answer": "Iron Boots",
+        "points": 25
+      },
+      {
+        "answer": "Iron Chain",
+        "points": 25
+      },
+      {
+        "answer": "Iron Chestplate",
+        "points": 25
+      },
+      {
+        "answer": "Iron Helmet",
+        "points": 25
+      },
+      {
+        "answer": "Iron Nautilus Armor",
+        "points": 25
+      },
+      {
+        "answer": "Iron Pickaxe",
+        "points": 25
+      },
+      {
+        "answer": "Iron Shovel",
+        "points": 25
+      },
+      {
+        "answer": "Iron Spear",
+        "points": 25
+      },
+      {
+        "answer": "Iron Sword",
+        "points": 25
+      },
+      {
+        "answer": "Jungle Log",
+        "points": 25
+      },
+      {
+        "answer": "Jungle Pyramid Map",
+        "points": 25
+      },
+      {
+        "answer": "Jungle Sapling",
+        "points": 25
+      },
+      {
+        "answer": "Leather Boots",
+        "points": 25
+      },
+      {
+        "answer": "Leather Cap",
+        "points": 25
+      },
+      {
+        "answer": "Leather Tunic",
+        "points": 25
+      },
+      {
+        "answer": "Light Gray Wool",
+        "points": 25
+      },
+      {
+        "answer": "Light Weighted Pressure Plate",
+        "points": 25
+      },
+      {
+        "answer": "Magma Cream",
+        "points": 25
+      },
+      {
+        "answer": "Mangrove Log",
+        "points": 25
+      },
+      {
+        "answer": "Map",
+        "points": 25
+      },
+      {
+        "answer": "Moss Block",
+        "points": 25
+      },
+      {
+        "answer": "Music Disc: Bounce",
+        "points": 25
+      },
+      {
+        "answer": "Music Disc: Creator",
+        "points": 25
+      },
+      {
+        "answer": "Music Disc: Flurry",
+        "points": 25
+      },
+      {
+        "answer": "Music Disc: Mellohi",
+        "points": 25
+      },
+      {
+        "answer": "Music Disc: Otherside",
+        "points": 25
+      },
+      {
+        "answer": "Music Disc: Precipice",
+        "points": 25
+      },
+      {
+        "answer": "Music Disc: Wait",
+        "points": 25
+      },
+      {
+        "answer": "Nether Quartz",
+        "points": 25
+      },
+      {
+        "answer": "Nether Wart",
+        "points": 25
+      },
+      {
+        "answer": "Oak Log",
+        "points": 25
+      },
+      {
+        "answer": "Oak Planks",
+        "points": 25
+      },
+      {
+        "answer": "Oak Sign",
+        "points": 25
+      },
+      {
+        "answer": "Ominous Bottle",
+        "points": 25
+      },
+      {
+        "answer": "Packed Ice",
+        "points": 25
+      },
+      {
+        "answer": "Pale Garden Camp Map",
+        "points": 25
+      },
+      {
+        "answer": "Poppy",
+        "points": 25
+      },
+      {
+        "answer": "Potion of Healing",
+        "points": 25
+      },
+      {
+        "answer": "Potion of Leaping",
+        "points": 25
+      },
+      {
+        "answer": "Potion of Night Vision",
+        "points": 25
+      },
+      {
+        "answer": "Potion of Regeneration",
+        "points": 25
+      },
+      {
+        "answer": "Potion of Strength",
+        "points": 25
+      },
+      {
+        "answer": "Potion of Swiftness",
+        "points": 25
+      },
+      {
+        "answer": "Potion of Water Breathing",
+        "points": 25
+      },
+      {
+        "answer": "Prismarine Crystals",
+        "points": 25
+      },
+      {
+        "answer": "Rabbit Hide",
+        "points": 25
+      },
+      {
+        "answer": "Raw Beef",
+        "points": 25
+      },
+      {
+        "answer": "Raw Cod",
+        "points": 25
+      },
+      {
+        "answer": "Raw Mutton",
+        "points": 25
+      },
+      {
+        "answer": "Raw Salmon",
+        "points": 25
+      },
+      {
+        "answer": "Red Key",
+        "points": 25
+      },
+      {
+        "answer": "Redstone Dust",
+        "points": 25
+      },
+      {
+        "answer": "Resin Clump",
+        "points": 25
+      },
+      {
+        "answer": "Sculk",
+        "points": 25
+      },
+      {
+        "answer": "Sculk Sensor",
+        "points": 25
+      },
+      {
+        "answer": "Shears",
+        "points": 25
+      },
+      {
+        "answer": "Shield",
+        "points": 25
+      },
+      {
+        "answer": "Short Grass",
+        "points": 25
+      },
+      {
+        "answer": "Smooth Stone",
+        "points": 25
+      },
+      {
+        "answer": "Snout Armor Trim",
+        "points": 25
+      },
+      {
+        "answer": "Snout Banner Pattern",
+        "points": 25
+      },
+      {
+        "answer": "Snow Block",
+        "points": 25
+      },
+      {
+        "answer": "Music Disc: Cat",
+        "points": 18
+      }
+    ]
+  }
+]
